@@ -3,9 +3,22 @@
 <head>
 <meta charset="UTF-8" />
   <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="2881d264-9742-451e-b1e2-2a4babb5a2d5" data-blockingmode="auto" type="text/javascript"></script>
+<!-- Meta Pixel — stub inicjowany natychmiast, poza blokowaniem Cookiebot -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1073081951103916');
+fbq('track','PageView');
+</script>
+<!-- fbevents.js ładowany tylko po zgodzie marketingowej (Cookiebot) -->
+<script type="text/plain" data-cookieconsent="marketing"
+  src="https://connect.facebook.net/en_US/fbevents.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Cyprus Property & Residency Consultancy | NIRON Invest Group</title>
-<meta name="description" content="A focused 30-minute private consultation with on-the-ground consultants living in Cyprus since 2022. €68M+ in vetted transactions. Independent buyer consultancy." />
+<title>Cyprus Property & Residency Advisory | NIRON Invest Group</title>
+<meta name="description" content="A focused 30-minute private consultation with on-the-ground advisors living in Cyprus since 2022. €68M+ in vetted transactions. Independent buyer advisory." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -33,14 +46,13 @@ img { display: block; max-width: 100%; }
 /* NAV */
 .nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  padding: 0; height: 80px; padding-left: 2.5rem; padding-right: 2.5rem;
+  padding: 1.4rem 2.5rem;
   display: flex; align-items: center; justify-content: space-between;
   background: rgba(255,255,255,0.96);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(1,70,78,0.1);
-  overflow: visible;
 }
-.nav__logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; overflow: visible; }
+.nav__logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
 .nav__logo svg { height: 36px; width: auto; }
 .nav__cta {
   background: var(--green); color: #fff;
@@ -78,8 +90,8 @@ img { display: block; max-width: 100%; }
   font-family: var(--heading); font-size: clamp(2.4rem, 4vw, 3.8rem);
   font-weight: 400; color: #fff; line-height: 1.15; margin-bottom: 1.5rem;
 }
-.hero__h1 em { font-style: italic; color: #FFB74D; text-shadow: 0 1px 8px rgba(0,0,0,0.18); }
-.hero__sub { color: rgba(255,255,255,0.82); font-size: 1rem; font-weight: 400; line-height: 1.7; margin-bottom: 2rem; max-width: 46ch; }
+.hero__h1 em { font-style: italic; color: rgba(200,146,42,0.9); }
+.hero__sub { color: rgba(255,255,255,0.82); font-size: 1rem; font-weight: 300; line-height: 1.7; margin-bottom: 2rem; max-width: 46ch; }
 .hero__trust { display: flex; gap: 2rem; }
 .hero__trust-item { text-align: center; }
 .hero__trust-num { font-family: var(--heading); font-size: 1.8rem; font-weight: 400; color: #fff; line-height: 1; }
@@ -101,7 +113,6 @@ img { display: block; max-width: 100%; }
 .hero__card-sub { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.5; }
 .form-field { margin-bottom: 1rem; }
 .form-field label { display: block; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.35rem; }
-.form-field label .req { color: var(--amber); margin-left: 2px; }
 .form-field input,
 .form-field select {
   width: 100%; padding: 0.75rem 1rem;
@@ -239,8 +250,7 @@ img { display: block; max-width: 100%; }
 .faq__a-inner { padding: 0 0 1.5rem; font-size: 0.9rem; color: var(--text-muted); line-height: 1.8; }
 
 /* FOOTER */
-.footer { background: var(--green-dark); color: rgba(255,255,255,0.7); padding: 3rem 0 2rem; position: relative; overflow: hidden; }
-.footer__watermark { position: absolute; right: -80px; bottom: -60px; width: 340px; opacity: 0.08; pointer-events: none; user-select: none; }
+.footer { background: var(--green-dark); color: rgba(255,255,255,0.7); padding: 3rem 0 2rem; }
 .footer__inner { }
 .footer__logo { font-family: var(--heading); font-size: 1.4rem; font-weight: 400; color: rgba(255,255,255,0.9); letter-spacing: 0.12em; margin-bottom: 1.5rem; }
 .footer__disclaimer { font-size: 0.75rem; line-height: 1.75; max-width: 80ch; margin-bottom: 2rem; color: rgba(255,255,255,0.5); }
@@ -280,31 +290,16 @@ img { display: block; max-width: 100%; }
   .hero__trust { flex-wrap: wrap; gap: 1.25rem; }
 }
 </style>
-
-<!-- Meta Pixel (Cookiebot-managed) -->
-<script type="text/plain" data-cookieconsent="marketing">
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window,document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1073081951103916');
-fbq('track','PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel -->
 </head>
 <body>
 
 <!-- NAV -->
 <nav class="nav">
   <a class="nav__logo" href="#">
-    <img src="./niron-logo-green.png" alt="NIRON Invest Group" style="height:110px;width:auto;display:block;" />
+    <svg viewBox="0 0 220 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <text x="0" y="40" font-family="Cormorant Garamond, Georgia, serif" font-size="44" font-weight="400" fill="#01464E" letter-spacing="4">NIRON</text>
+      <text x="0" y="52" font-family="Jost, sans-serif" font-size="9" font-weight="500" fill="#01464E" letter-spacing="8">INVEST GROUP</text>
+    </svg>
   </a>
   <a href="#consultation" class="nav__cta">Book Your 30-Min Call</a>
 </nav>
@@ -315,9 +310,9 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
   <div class="hero__overlay"></div>
   <div class="hero__inner">
     <div class="hero__text">
-      <span class="hero__eyebrow">Independent Buyer Consultancy · Cyprus Property &amp; Residency</span>
+      <span class="hero__eyebrow">Independent Buyer Advisory · Cyprus Property &amp; Residency</span>
       <h1 class="hero__h1">You're exploring Cyprus property.<br /><em>Let's determine if it actually<br />aligns with your wealth strategy.</em></h1>
-      <p class="hero__sub">A focused, 30‑minute private consultation with our UK Consultancy team — based in Paphos, Cyprus since 2022, backed by €68M+ in vetted transactions.</p>
+      <p class="hero__sub">A focused, 30‑minute private consultation with our UK Advisory team — based in Paphos, Cyprus since 2022, backed by €68M+ in vetted transactions.</p>
       <div class="hero__proof">
         <div class="hero__proof-item">
           <span class="hero__proof-icon">◎</span>
@@ -340,19 +335,15 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
         <p class="hero__card-sub">Strictly confidential · No automated robocalls · Direct consultation with an experienced partner in Cyprus.</p>
         <form id="hero-form" onsubmit="submitForm(event,'hero-form')">
           <div class="form-field">
-            <label for="h-name">Full Name <span class="req">*</span></label>
+            <label for="h-name">Full Name</label>
             <input type="text" id="h-name" name="name" placeholder="Your full name" required />
           </div>
           <div class="form-field">
-            <label for="h-phone">Direct Phone (UK +44) <span class="req">*</span></label>
+            <label for="h-phone">Direct Phone (UK +44)</label>
             <input type="tel" id="h-phone" name="phone" placeholder="+44 7xxx xxxxxx" required />
           </div>
           <div class="form-field">
-            <label for="h-email">Email Address <span class="req">*</span></label>
-            <input type="email" id="h-email" name="email" placeholder="your@email.com" required />
-          </div>
-          <div class="form-field">
-            <label for="h-goal">Primary Objective <span class="req">*</span></label>
+            <label for="h-goal">Primary Objective</label>
             <select id="h-goal" name="goal" required>
               <option value="" disabled selected>Select your objective</option>
               <option>Tax Relocation &amp; Permanent Residency</option>
@@ -361,7 +352,7 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
             </select>
           </div>
           <div class="form-field">
-            <label for="h-budget">Allocated Capital Budget <span class="req">*</span></label>
+            <label for="h-budget">Allocated Capital Budget</label>
             <select id="h-budget" name="budget" required>
               <option value="" disabled selected>Select your budget range</option>
               <option>£250,000 – £450,000</option>
@@ -369,15 +360,6 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
               <option>£850,000+</option>
             </select>
           </div>
-                    <div class="form-field">
-            <label for="h-time">Preferred Call Time (UK)</label>
-            <select id="h-time" name="preferred_time">
-              <option value="" disabled selected>Select preferred time</option>
-              <option>Morning (9am – 12pm)</option>
-              <option>Afternoon (12pm – 7pm)</option>
-            </select>
-          </div>
-          <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
           <button type="submit" class="form-submit">Schedule My 30-Minute Call</button>
           <p class="form-micro">Strictly confidential. No automated robocalls. A direct consultation with an experienced partner in Cyprus.</p>
         </form>
@@ -401,7 +383,7 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
   <div class="container">
     <div class="section__header">
       <span class="eyebrow">Your Situation</span>
-      <h2 class="section__h2">Three distinct paths.<br />One trusted partner.</h2>
+      <h2 class="section__h2">Three distinct paths.<br />One trusted advisory partner.</h2>
     </div>
     <div class="tracks__grid">
       <div class="track">
@@ -418,7 +400,7 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
       </div>
       <div class="track">
         <div class="track__num">03</div>
-        <h3 class="track__title">Capital Diversification</h3>
+        <h3 class="track_title">Capital Diversification</h3>
         <p class="track__body">You want to shift liquid capital into tangible, euro-denominated real estate assets with clear downside protection, verified build quality, and capital growth potential.</p>
         <span class="track__tag">Wealth Preservation · Euro Assets</span>
       </div>
@@ -500,8 +482,8 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
 <section class="section section--cream">
   <div class="container">
     <div class="section__header">
-      <span class="eyebrow">The Team Behind NIRON</span>
-      <h2 class="section__h2">The founders on the ground in Cyprus</h2>
+      <span class="eyebrow">Who You Will Be Speaking With</span>
+      <h2 class="section__h2">Your advisors on the ground in Cyprus</h2>
     </div>
     <div class="founders__grid founders__grid--two">
       <div class="founder-card">
@@ -510,9 +492,9 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
         </div>
         <div class="founder-card__body">
           <h3 class="founder__name">Karolina Lewinska</h3>
-          <p class="founder__role">Co-Founder &amp; Director</p>
+          <p class="founder__role">Co-Founder &amp; Advisory Director</p>
           <div class="founder__divider"></div>
-          <p class="founder__bio">Living and working permanently in Paphos, Cyprus since 2022. Karolina brings a Family Office approach to international property acquisition — combining meticulous legal due diligence with a deep understanding of the personal and financial objectives of high-net-worth buyers. She oversees client relationships and ensures every acquisition is approached with rigour, clarity and long-term perspective.</p>
+          <p class="founder__bio">Living and working permanently in Paphos, Cyprus since 2022. Karolina brings a Family Office approach to international property acquisition — combining meticulous legal due diligence with a deep understanding of the personal and financial objectives of high-net-worth buyers. She conducts all initial strategy calls personally.</p>
         </div>
       </div>
       <div class="founder-card">
@@ -543,10 +525,10 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
       <div>
         <span class="eyebrow">Book Your Consultation</span>
         <h2 class="form-section__h2">Request Your Confidential 30-Minute Cyprus Consultation</h2>
-        <p class="form-section__body">Complete the form and one of our consultants will contact you within 24 hours to arrange a time that suits your schedule. Available mornings and afternoons, including weekends (UK time).</p>
+        <p class="form-section__body">Complete the form and one of our advisors will contact you within 24 hours to arrange a time that suits your schedule. We gladly accommodate UK afternoon and weekend availability.</p>
         <ul class="form-section__checklist">
           <li>Complimentary and completely non-transactional</li>
-          <li>Conducted directly by Michael Datchebli — Business Developer based in Paphos, Cyprus</li>
+          <li>Conducted directly by Michael Datchebli — UK Advisory Consultant based in Paphos, Cyprus</li>
           <li>Tailored to your specific legal, tax, and capital position</li>
           <li>No property listings or sales pitches during the initial call</li>
           <li>UK-friendly scheduling — evenings and weekends available</li>
@@ -554,10 +536,10 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
       </div>
       <div>
         <div class="michael-intro" style="margin-bottom:2rem;">
-          <img src="./michael-lp.jpg" class="michael-intro__img" alt="Michael — NIRON Invest Group UK Business Developer" />
+          <img src="./michael-lp.jpg" class="michael-intro__img" alt="Michael — NIRON Invest Group UK Advisor" />
           <div class="michael-intro__text">
             <strong>Michael Datchebli</strong>
-            <span>Business Developer</span>
+            <span>UK Advisory Consultant</span>
           </div>
         </div>
         <div class="form-card">
@@ -565,19 +547,15 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
         <p class="form-card__sub">Strictly confidential · No automated robocalls · Direct consultation with an experienced partner in Cyprus</p>
         <form id="main-form" onsubmit="submitForm(event,'main-form')">
           <div class="form-field">
-            <label for="m-name">Full Name <span class="req">*</span></label>
+            <label for="m-name">Full Name</label>
             <input type="text" id="m-name" name="name" placeholder="Your full name" required />
           </div>
           <div class="form-field">
-            <label for="m-phone">Direct Phone Number (UK +44) <span class="req">*</span></label>
+            <label for="m-phone">Direct Phone Number (UK +44)</label>
             <input type="tel" id="m-phone" name="phone" placeholder="+44 7xxx xxxxxx" required />
           </div>
           <div class="form-field">
-            <label for="m-email">Email Address <span class="req">*</span></label>
-            <input type="email" id="m-email" name="email" placeholder="your@email.com" required />
-          </div>
-          <div class="form-field">
-            <label for="m-goal">Primary Objective <span class="req">*</span></label>
+            <label for="m-goal">Primary Objective</label>
             <select id="m-goal" name="goal" required>
               <option value="" disabled selected>Select your objective</option>
               <option>Tax Relocation &amp; Permanent Residency</option>
@@ -586,33 +564,24 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
             </select>
           </div>
           <div class="form-field">
-            <label for="m-budget">Allocated Capital Budget <span class="req">*</span></label>
-            <select id="m-budget" name="budget" required>
+            <label for="m-budget">Allocated Capital Budget</label>
+             <select id="m-budget" name="budget" required>
               <option value="" disabled selected>Select your budget range</option>
               <option>£250,000 – £450,000</option>
               <option>£450,000 – £850,000</option>
               <option>£850,000+</option>
             </select>
           </div>
-                    <div class="form-field">
-            <label for="m-time">Preferred Call Time (UK)</label>
-            <select id="m-time" name="preferred_time">
-              <option value="" disabled selected>Select preferred time</option>
-              <option>Morning (9am – 12pm)</option>
-              <option>Afternoon (12pm – 7pm)</option>
-            </select>
-          </div>
           <div class="form-consent">
             <input type="checkbox" id="consent" name="consent" required />
             <label for="consent">I consent to NIRON Invest Group contacting me by phone to arrange the consultation. My data will be processed in accordance with the <a href="./privacy.html" target="_blank">Privacy Policy</a> and will not be shared with third parties.</label>
           </div>
-          <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
           <button type="submit" class="form-submit">Schedule My 30-Minute Call →</button>
         </form>
         <div class="form-success" id="main-success">
           <div class="form-success__icon">✓</div>
           <h3 class="form-success__title">Consultation Request Confirmed</h3>
-          <p class="form-success__body">Thank you. Your details have been securely passed to our team in Cyprus. One of our consultants will contact you within 24 hours to arrange your call.</p>
+          <p class="form-success__body">Thank you. Your details have been securely passed to our advisory team in Cyprus. One of our advisors will contact you within 24 hours to arrange your call.</p>
         </div>
       </div>
         </div><!-- /form-card -->
@@ -669,17 +638,16 @@ src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"
 
 <!-- FOOTER -->
 <footer class="footer">
-  <img src="./niron-n-watermark.png" alt="" class="footer__watermark" aria-hidden="true" />
   <div class="container">
     <div class="footer__inner">
       <div class="footer__logo">NIRON INVEST GROUP</div>
       <p class="footer__disclaimer">
-        Niron Invest Group provides property consultancy and transaction coordination services. We are not regulated tax advisors, financial brokers, or legal practitioners. NIRON does not act as a licensed real estate agent — we provide independent buyer consultancy services. We advise; we do not sell. Real estate values can fluctuate and past performance does not guarantee future results. Tax implications depend on individual circumstances and require independent professional advice from a qualified adviser in your jurisdiction. This website is intended for information purposes only and does not constitute a financial promotion, investment advice, or a solicitation to buy or sell any asset. This site is directed at UK residents only. Niron Invest Group operates under the laws of the Republic of Cyprus.
+        Niron Invest Group provides property advisory and transaction coordination services. We are not regulated tax advisors, financial brokers, or legal practitioners. Real estate values can fluctuate and past performance does not guarantee future results. Tax implications depend on individual circumstances and require independent professional advice from a qualified adviser in your jurisdiction. This website is intended for information purposes only and does not constitute a financial promotion, investment advice, or a solicitation to buy or sell any asset. This site is directed at UK residents only. Niron Invest Group operates under the laws of the Republic of Cyprus.
       </p>
       <div class="footer__bottom">
         <div>
         <div style="font-family:var(--heading);font-size:0.95rem;color:rgba(255,255,255,0.5);font-style:italic;margin-bottom:0.4rem;">Where capital finds its ground.</div>
-        <span>© 2025 NIRON Invest Group. All rights reserved. Registered in Cyprus. Niron Invest Group provides property consultancy and transaction coordination services. Not regulated by the FCA. Not a financial promotion.</span>
+        <span>© 2025 NIRON Invest Group. All rights reserved. Registered in Cyprus. Niron Invest Group provides property advisory and transaction coordination services. Not regulated by the FCA. Not a financial promotion.</span>
       </div>
         <nav class="footer__links">
           <a href="https://www.niron-ig.pl/polityka">Privacy Policy</a>
@@ -706,54 +674,76 @@ function toggleFaq(btn) {
   }
 }
 
+async function sha256(str) {
+  if (!str) return '';
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str.trim().toLowerCase()));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2,'0')).join('');
+}
+function genEventId() {
+  return 'ev_' + Date.now() + '_' + Math.random().toString(36).slice(2,9);
+}
+function getCookie(name) {
+  const m = document.cookie.match('(?:^|;)\\s*' + name + '=([^;]*)');
+  return m ? decodeURIComponent(m[1]) : '';
+}
+
 async function submitForm(e, formId) {
   e.preventDefault();
   const form = e.target;
   const btn = form.querySelector('.form-submit');
   btn.textContent = 'Sending…';
   btn.disabled = true;
-  const val = (n) => (form.querySelector('[name="' + n + '"]') || {}).value || '';
   const data = {
-    name: val('name'),
-    phone: val('phone'),
-    goal: val('goal'),
-    budget: val('budget'),
+    name: form.querySelector('[name="name"]').value,
+    phone: form.querySelector('[name="phone"]').value,
+    goal: form.querySelector('[name="goal"]').value,
+    budget: form.querySelector('[name="budget"]').value,
     source: 'niron-ig.com · UK Landing Page',
-    consent: true, email: val('email'), message: ''
+    consent: true, email: 'n/a', message: ''
   };
-  // Copy to Niron CRM (lead + English welcome email), sent alongside Make.
+
+  const eventId = genEventId();
   const qs = new URLSearchParams(window.location.search);
-  const utm = {};
-  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach((k) => { if (qs.get(k)) utm[k] = qs.get(k); });
-  const crm = {
-    formId: formId === 'main-form' ? 'www-uk-main' : 'www-uk-hero',
-    pageUrl: window.location.href,
-    fullName: data.name,
-    email: data.email,
-    phone: data.phone,
-    utm: utm,
-    hp: val('hp'),
-    fields: { 'Primary objective': data.goal, 'Budget': data.budget, 'Preferred call time (UK)': val('preferred_time') }
+  const ph_sha = await sha256((data.phone || '').replace(/\s/g,''));
+
+  const makePayload = {
+    ...data,
+    capi: {
+      event_name: 'Lead',
+      event_id: eventId,
+      event_source_url: window.location.href,
+      action_source: 'website',
+      custom_data: {
+        content_name: 'UK Consultation Request',
+        content_category: data.goal || '',
+        currency: 'GBP'
+      },
+      user_data: {
+        em: '',
+        ph: ph_sha,
+        client_ua: navigator.userAgent,
+        fbp: getCookie('_fbp'),
+        fbc: getCookie('_fbc') || (qs.get('fbclid') ? '_fb.' + Date.now() + '.' + qs.get('fbclid') : '')
+      }
+    }
   };
-  await Promise.allSettled([
-    fetch('https://hook.eu2.make.com/4jajq1uomn5c8fd5se6xg472ehl4md2b', {
+
+  try {
+    await fetch('https://crm.niron-ig.com/api/leads/uk-landing', {
       method: 'POST', headers: {'Content-Type':'application/json'},
-      body: JSON.stringify(data), mode: 'no-cors'
-    }),
-    fetch('https://crm.niron-ig.com/api/leads/www/public', {
-      method: 'POST', headers: {'Content-Type':'application/json'},
-      body: JSON.stringify(crm)
-    })
-  ]);
-  // Meta Pixel — Lead event (fires only after consent via Cookiebot)
+      body: JSON.stringify(makePayload), mode: 'no-cors'
+    });
+  } catch(_) {}
+
   if (typeof fbq === 'function') {
     fbq('track', 'Lead', {
       content_name: 'UK Consultation Request',
       content_category: data.goal || '',
       currency: 'GBP'
-    });
+    }, { eventID: eventId });
   }
-    if (formId === 'main-form') {
+
+  if (formId === 'main-form') {
     form.style.display = 'none';
     document.getElementById('main-success').style.display = 'block';
   } else {
