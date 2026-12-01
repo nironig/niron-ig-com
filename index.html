@@ -690,6 +690,16 @@ function getCookie(name) {
 async function submitForm(e, formId) {
   e.preventDefault();
   const form = e.target;
+  // Phone is the only way to reach the lead: at least 7 digits, not one digit repeated.
+  // The CRM rejects anything else, and no-cors means the page would never know.
+  const phoneEl = form.querySelector('[name="phone"]');
+  const digits = (phoneEl.value || '').replace(/\D/g, '');
+  if (digits.length < 7 || /^(\d)\1+$/.test(digits)) {
+    phoneEl.setCustomValidity('Please enter a phone number we can call you on, e.g. +44 7700 900123.');
+    phoneEl.reportValidity();
+    phoneEl.addEventListener('input', () => phoneEl.setCustomValidity(''), { once: true });
+    return;
+  }
   const btn = form.querySelector('.form-submit');
   btn.textContent = 'Sending…';
   btn.disabled = true;
