@@ -11,837 +11,951 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 
-<!-- Cookiebot — without data-blockingmode to prevent white screen -->
+<!-- Cookiebot — without data-blockingmode -->
 <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="2881d264-9742-451e-b1e2-2a4babb5a2d5" data-culture="EN" type="text/javascript"></script>
 
 <!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1073081951103916');
-fbq('track', 'PageView');
+fbq('init','1073081951103916');
+fbq('track','PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1073081951103916&ev=PageView&noscript=1"/></noscript>
 
 <style>
-  :root {
-    --green: #01464E;
-    --amber: #F7A540;
-    --cream: #F9F6F1;
-    --dark: #1A1A1A;
-    --mid: #4A4A4A;
-    --light-green: #EDF3F3;
-    --border: #D9D3C8;
-  }
-
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    font-family: 'Jost', sans-serif;
-    font-weight: 300;
-    color: var(--dark);
-    background: #fff;
-    line-height: 1.6;
-  }
-
-  /* ── TYPOGRAPHY ── */
-  h1, h2, h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 400;
-    line-height: 1.15;
-  }
-
-  h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); }
-  h2 { font-size: clamp(1.6rem, 4vw, 2.4rem); }
-
-  .eyebrow {
-    font-family: 'Jost', sans-serif;
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--amber);
-  }
-
-  /* ── LAYOUT ── */
-  .container {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 24px;
-  }
-
-  section { padding: 72px 0; }
-
-  /* ── TRUST BAR ── */
-  .trust-bar {
-    background: var(--green);
-    color: rgba(255,255,255,0.75);
-    text-align: center;
-    padding: 10px 24px;
-    font-size: 0.78rem;
-    letter-spacing: 0.06em;
-  }
-  .trust-bar span { color: #fff; font-weight: 400; }
-
-  /* ── HERO ── */
-  #hero {
-    background: var(--cream);
-    padding: 64px 0 72px;
-  }
-
-  .hero-inner {
-    display: grid;
-    grid-template-columns: 1fr 420px;
-    gap: 56px;
-    align-items: start;
-  }
-
-  .hero-copy { padding-top: 8px; }
-
-  .hero-copy h1 {
-    margin: 16px 0 20px;
-    color: var(--green);
-  }
-
-  .hero-subtitle {
-    font-size: 1.05rem;
-    color: var(--mid);
-    margin-bottom: 12px;
-    max-width: 480px;
-  }
-
-  .hero-support {
-    font-size: 0.85rem;
-    color: var(--mid);
-    opacity: 0.75;
-    margin-bottom: 32px;
-  }
-
-  /* Guide mockup placeholder */
-  .guide-mockup {
-    margin-top: 32px;
-    background: var(--green);
-    border-radius: 4px;
-    aspect-ratio: 3/4;
-    max-width: 240px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 32px 24px;
-    text-align: center;
-  }
-
-  .guide-mockup-title {
-    font-family: 'Cormorant Garamond', serif;
-    color: #fff;
-    font-size: 1.3rem;
-    line-height: 1.3;
-    margin-bottom: 12px;
-  }
-
-  .guide-mockup-sub {
-    color: rgba(255,255,255,0.6);
-    font-size: 0.75rem;
-    letter-spacing: 0.08em;
-  }
-
-  /* ── FORM CARD ── */
-  .form-card {
-    background: #fff;
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 32px 28px;
-    box-shadow: 0 4px 24px rgba(1,70,78,0.08);
-  }
-
-  .form-card-label {
-    font-size: 0.75rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--green);
-    font-weight: 500;
-    margin-bottom: 20px;
-    display: block;
-  }
-
-  .form-group { margin-bottom: 16px; }
-
-  .form-group label {
-    display: block;
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: var(--mid);
-    margin-bottom: 6px;
-    letter-spacing: 0.03em;
-  }
-
-  .form-group input[type="text"],
-  .form-group input[type="email"] {
-    width: 100%;
-    padding: 11px 14px;
-    border: 1px solid var(--border);
-    border-radius: 3px;
-    font-family: 'Jost', sans-serif;
-    font-size: 0.95rem;
-    color: var(--dark);
-    background: #fff;
-    transition: border-color 0.2s;
-    outline: none;
-  }
-
-  .form-group input:focus { border-color: var(--green); }
-
-  /* Path radio */
-  .path-label {
-    display: block;
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: var(--mid);
-    margin-bottom: 10px;
-    letter-spacing: 0.03em;
-  }
-
-  .path-options { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
-
-  .path-option {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    cursor: pointer;
-    padding: 10px 12px;
-    border: 1px solid var(--border);
-    border-radius: 3px;
-    transition: border-color 0.2s, background 0.2s;
-  }
-
-  .path-option:has(input:checked) {
-    border-color: var(--green);
-    background: var(--light-green);
-  }
-
-  .path-option input[type="radio"] {
-    margin-top: 2px;
-    accent-color: var(--green);
-    flex-shrink: 0;
-    width: 16px;
-    height: 16px;
-  }
-
-  .path-option-text strong {
-    display: block;
-    font-size: 0.88rem;
-    font-weight: 500;
-    color: var(--dark);
-  }
-
-  .path-option-text span {
-    font-size: 0.78rem;
-    color: var(--mid);
-  }
-
-  /* Checkbox */
-  .consent-row {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    margin-bottom: 20px;
-    padding-top: 4px;
-  }
-
-  .consent-row input[type="checkbox"] {
-    margin-top: 2px;
-    accent-color: var(--green);
-    flex-shrink: 0;
-    width: 16px;
-    height: 16px;
-  }
-
-  .consent-row span {
-    font-size: 0.78rem;
-    color: var(--mid);
-    line-height: 1.5;
-  }
-
-  /* Submit button */
-  .btn-primary {
-    display: block;
-    width: 100%;
-    padding: 15px 24px;
-    background: var(--green);
-    color: #fff;
-    border: none;
-    border-radius: 3px;
-    font-family: 'Jost', sans-serif;
-    font-size: 0.95rem;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    cursor: pointer;
-    transition: background 0.2s, opacity 0.2s;
-    text-align: center;
-    text-decoration: none;
-  }
-
-  .btn-primary:hover { background: #013840; }
-  .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
-
-  .btn-secondary {
-    display: inline-block;
-    padding: 13px 28px;
-    background: transparent;
-    color: var(--green);
-    border: 1.5px solid var(--green);
-    border-radius: 3px;
-    font-family: 'Jost', sans-serif;
-    font-size: 0.95rem;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    cursor: pointer;
-    transition: all 0.2s;
-    text-decoration: none;
-  }
-
-  .btn-secondary:hover { background: var(--green); color: #fff; }
-
-  .form-note {
-    font-size: 0.75rem;
-    color: var(--mid);
-    opacity: 0.7;
-    text-align: center;
-    margin-top: 12px;
-    line-height: 1.5;
-  }
-
-  .form-note a { color: var(--green); }
-
-  /* Success state */
-  .form-success {
-    display: none;
-    text-align: center;
-    padding: 24px 0;
-  }
-
-  .form-success h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.5rem;
-    color: var(--green);
-    margin-bottom: 8px;
-  }
-
-  .form-success p {
-    font-size: 0.9rem;
-    color: var(--mid);
-  }
-
-  /* ── SECTION 2: PROBLEM ── */
-  #problem { background: #fff; }
-
-  .problem-steps { margin: 40px 0 32px; }
-
-  .problem-step {
-    display: grid;
-    grid-template-columns: 48px 1fr;
-    gap: 20px;
-    margin-bottom: 28px;
-    align-items: start;
-  }
-
-  .step-number {
-    width: 48px;
-    height: 48px;
-    background: var(--green);
-    color: #fff;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.3rem;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-
-  .step-content strong {
-    display: block;
-    font-weight: 500;
-    font-size: 0.95rem;
-    margin-bottom: 4px;
-    color: var(--dark);
-  }
-
-  .step-content p {
-    font-size: 0.9rem;
-    color: var(--mid);
-    line-height: 1.6;
-  }
-
-  .section-close {
-    font-style: italic;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.1rem;
-    color: var(--green);
-  }
-
-  /* ── SECTION 3: PATHS ── */
-  #paths { background: var(--cream); }
-
-  .paths-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    margin: 40px 0 44px;
-  }
-
-  .path-card {
-    background: #fff;
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 28px 24px;
-  }
-
-  .path-card h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.35rem;
-    color: var(--green);
-    margin-bottom: 12px;
-  }
-
-  .path-card p {
-    font-size: 0.88rem;
-    color: var(--mid);
-    line-height: 1.6;
-    margin-bottom: 16px;
-  }
-
-  .path-chapters {
-    font-size: 0.75rem;
-    letter-spacing: 0.08em;
-    color: var(--amber);
-    font-weight: 500;
-    text-transform: uppercase;
-  }
-
-  .paths-cta { text-align: center; }
-
-  /* ── SECTION 4: WHAT'S INSIDE ── */
-  #inside { background: #fff; }
-
-  .inside-list {
-    list-style: none;
-    margin: 36px 0;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px 40px;
-  }
-
-  .inside-list li {
-    display: flex;
-    gap: 14px;
-    align-items: flex-start;
-    font-size: 0.9rem;
-    color: var(--mid);
-    line-height: 1.6;
-  }
-
-  .inside-list li::before {
-    content: '';
-    width: 20px;
-    height: 20px;
-    background: var(--amber);
-    border-radius: 50%;
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-
-  /* ── SECTION 5: NOT FOR YOU ── */
-  #filter { background: var(--cream); }
-
-  .filter-list {
-    list-style: none;
-    margin: 32px 0;
-  }
-
-  .filter-list li {
-    display: flex;
-    gap: 14px;
-    align-items: flex-start;
-    padding: 14px 0;
-    border-bottom: 1px solid var(--border);
-    font-size: 0.95rem;
-    color: var(--mid);
-  }
-
-  .filter-list li:last-child { border-bottom: none; }
-
-  .filter-list li::before {
-    content: '×';
-    color: var(--amber);
-    font-size: 1.1rem;
-    font-weight: 500;
-    flex-shrink: 0;
-    margin-top: 1px;
-  }
-
-  .filter-close {
-    font-size: 1rem;
-    color: var(--green);
-    margin-bottom: 32px;
-    font-style: italic;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.1rem;
-  }
-
-  /* ── SECTION 6: AUTHORS ── */
-  #authors { background: #fff; }
-
-  .authors-inner {
-    display: grid;
-    grid-template-columns: 1fr 320px;
-    gap: 56px;
-    align-items: start;
-  }
-
-  .authors-photo {
-    background: var(--light-green);
-    border-radius: 4px;
-    aspect-ratio: 4/5;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--green);
-    font-size: 0.8rem;
-    text-align: center;
-    padding: 16px;
-    opacity: 0.6;
-  }
-
-  blockquote {
-    border-left: 3px solid var(--amber);
-    padding: 20px 24px;
-    margin: 28px 0;
-    background: var(--cream);
-    border-radius: 0 4px 4px 0;
-  }
-
-  blockquote p {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.15rem;
-    font-style: italic;
-    color: var(--dark);
-    line-height: 1.6;
-    margin-bottom: 10px;
-  }
-
-  blockquote cite {
-    font-size: 0.8rem;
-    color: var(--mid);
-    font-style: normal;
-    letter-spacing: 0.06em;
-  }
-
-  .authors-bullets {
-    list-style: none;
-    margin-top: 20px;
-  }
-
-  .authors-bullets li {
-    padding: 8px 0;
-    border-bottom: 1px solid var(--border);
-    font-size: 0.88rem;
-    color: var(--mid);
-    display: flex;
-    gap: 10px;
-    align-items: center;
-  }
-
-  .authors-bullets li::before {
-    content: '·';
-    color: var(--amber);
-    font-size: 1.5rem;
-    line-height: 0;
-    margin-top: 4px;
-  }
-
-  /* ── SECTION 7: FINAL CTA ── */
-  #final-cta {
-    background: var(--green);
-    padding: 72px 0;
-  }
-
-  #final-cta h2 {
-    color: #fff;
-    max-width: 560px;
-  }
-
-  #final-cta .support-text {
-    color: rgba(255,255,255,0.65);
-    font-size: 0.9rem;
-    margin: 12px 0 36px;
-  }
-
-  .final-form-wrap {
-    background: #fff;
-    border-radius: 4px;
-    padding: 32px 28px;
-    max-width: 480px;
-  }
-
-  /* ── FAQ ── */
-  #faq { background: var(--cream); }
-
-  .faq-list { margin-top: 36px; }
-
-  details {
-    border-bottom: 1px solid var(--border);
-  }
-
-  details:first-of-type { border-top: 1px solid var(--border); }
-
-  summary {
-    padding: 20px 0;
-    cursor: pointer;
-    font-weight: 500;
-    font-size: 0.95rem;
-    color: var(--dark);
-    list-style: none;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-  }
-
-  summary::after {
-    content: '+';
-    color: var(--amber);
-    font-size: 1.3rem;
-    font-weight: 300;
-    flex-shrink: 0;
-    transition: transform 0.2s;
-  }
-
-  details[open] summary::after { transform: rotate(45deg); }
-
-  details p {
-    padding: 0 0 20px;
-    font-size: 0.9rem;
-    color: var(--mid);
-    line-height: 1.65;
-  }
-
-  /* ── FOOTER ── */
-  footer {
-    background: var(--dark);
-    color: rgba(255,255,255,0.45);
-    text-align: center;
-    padding: 32px 24px;
-    font-size: 0.75rem;
-    line-height: 1.8;
-  }
-
-  footer a { color: rgba(255,255,255,0.6); }
-
-  /* ── RESPONSIVE ── */
-  @media (max-width: 860px) {
-    .hero-inner {
-      grid-template-columns: 1fr;
-    }
-
-    .hero-copy { order: 1; }
-    .form-card-wrap { order: 2; }
-
-    .guide-mockup { display: none; }
-
-    .paths-grid { grid-template-columns: 1fr; }
-
-    .inside-list { grid-template-columns: 1fr; }
-
-    .authors-inner { grid-template-columns: 1fr; }
-    .authors-photo { display: none; }
-  }
-
-  @media (max-width: 540px) {
-    section { padding: 52px 0; }
-    .form-card { padding: 24px 20px; }
-  }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  color: #1a1a1a;
+  background: #fff;
+  line-height: 1.6;
+}
+
+/* ── VARIABLES ── */
+:root {
+  --green: #01464E;
+  --amber: #C8963C;
+  --cream: #F9F6F1;
+  --mid: #555;
+  --border: #E0DAD2;
+}
+
+/* ── NAV ── */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(255,255,255,0.97);
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 64px;
+}
+
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  text-decoration: none;
+  color: #1a1a1a;
+}
+
+.nav-logo-main {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.nav-logo-sub {
+  font-family: 'Jost', sans-serif;
+  font-size: 0.55rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #888;
+  margin-top: 2px;
+}
+
+.nav-cta {
+  background: var(--green);
+  color: #fff;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: background 0.2s;
+}
+.nav-cta:hover { background: #013840; }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-top: 64px;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://uk.niron-ig.com/hero-lp.jpg') center center / cover no-repeat;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(1,22,24,0.72) 0%, rgba(1,22,24,0.45) 55%, rgba(1,22,24,0.2) 100%);
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  gap: 64px;
+  align-items: center;
+}
+
+.hero__copy { color: #fff; }
+
+.hero__eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.hero__h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.hero__subtitle {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 10px;
+  max-width: 440px;
+  line-height: 1.65;
+}
+
+.hero__support {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 36px;
+}
+
+.hero__bullets {
+  list-style: none;
+  margin-bottom: 36px;
+}
+
+.hero__bullets li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,0.75);
+  font-size: 0.88rem;
+  margin-bottom: 8px;
+}
+
+.hero__bullets li::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--amber);
+  flex-shrink: 0;
+}
+
+.hero__scroll-cta {
+  display: inline-block;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 2px;
+}
+
+/* ── FORM CARD ── */
+.form-card {
+  background: #fff;
+  padding: 36px 32px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+}
+
+.form-card__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  color: var(--green);
+  margin-bottom: 6px;
+}
+
+.form-card__sub {
+  font-size: 0.78rem;
+  color: #888;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.form-field { margin-bottom: 16px; }
+
+.form-field label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.form-field input[type="text"],
+.form-field input[type="email"] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  background: transparent;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-field input:focus { border-bottom-color: var(--green); }
+
+/* Path selector */
+.path-label {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.path-options { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+
+.path-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.path-opt:has(input:checked) {
+  border-color: var(--green);
+  background: #f0f5f5;
+}
+
+.path-opt input[type="radio"] {
+  margin-top: 3px;
+  accent-color: var(--green);
+  flex-shrink: 0;
+}
+
+.path-opt-label strong {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.path-opt-label span {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+/* Checkbox */
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.check-row input[type="checkbox"] {
+  margin-top: 2px;
+  accent-color: var(--green);
+  flex-shrink: 0;
+}
+
+.check-row span {
+  font-size: 0.75rem;
+  color: #888;
+  line-height: 1.5;
+}
+
+/* Buttons */
+.btn-submit {
+  width: 100%;
+  background: var(--green);
+  color: #fff;
+  border: none;
+  padding: 15px 24px;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-submit:hover { background: #013840; }
+.btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.form-note {
+  font-size: 0.72rem;
+  color: #aaa;
+  text-align: center;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+.form-note a { color: var(--green); }
+
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 24px 0;
+}
+.form-success h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  color: var(--green);
+  margin-bottom: 8px;
+}
+.form-success p { font-size: 0.88rem; color: #888; }
+
+/* ── SECTION BASE ── */
+.section { padding: 80px 0; }
+.section--cream { background: var(--cream); }
+.section--white { background: #fff; }
+.section--dark { background: var(--green); color: #fff; }
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.container--narrow { max-width: 760px; }
+.container--tight { max-width: 680px; }
+
+.section-eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+/* ── SECTION 2: PROBLEM ── */
+.problem-steps { margin: 44px 0 36px; }
+
+.problem-step {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+  align-items: start;
+}
+
+.step-num {
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--green);
+  color: var(--green);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-body strong {
+  display: block;
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  color: #1a1a1a;
+}
+
+.step-body p {
+  font-size: 0.9rem;
+  color: var(--mid);
+  line-height: 1.65;
+}
+
+.section-close {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--green);
+}
+
+/* ── SECTION 3: PATHS ── */
+.paths-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  margin: 44px 0 48px;
+}
+
+.path-card {
+  background: #fff;
+  padding: 32px 28px;
+}
+
+.path-card__num {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  color: var(--amber);
+  margin-bottom: 14px;
+  font-weight: 400;
+}
+
+.path-card h3 {
+  color: var(--green);
+  margin-bottom: 14px;
+  font-size: 1.25rem;
+}
+
+.path-card p {
+  font-size: 0.88rem;
+  color: var(--mid);
+  line-height: 1.65;
+  margin-bottom: 16px;
+}
+
+.path-card__chapters {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #aaa;
+}
+
+.paths-cta { text-align: center; }
+
+.btn-outline {
+  display: inline-block;
+  padding: 13px 32px;
+  border: 1px solid var(--green);
+  color: var(--green);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.btn-outline:hover { background: var(--green); color: #fff; }
+
+/* ── SECTION 4: INSIDE ── */
+.inside-list {
+  list-style: none;
+  margin: 36px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+.inside-list li {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+  color: var(--mid);
+  line-height: 1.6;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding-right: 32px;
+}
+
+.inside-list li::before {
+  content: '—';
+  color: var(--amber);
+  flex-shrink: 0;
+  font-weight: 300;
+}
+
+/* ── SECTION 5: FILTER ── */
+.filter-list {
+  list-style: none;
+  margin: 32px 0;
+}
+
+.filter-list li {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+  color: var(--mid);
+}
+
+.filter-list li:last-child { border-bottom: none; }
+
+.filter-list li::before {
+  content: '×';
+  color: var(--amber);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.filter-close {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--green);
+  margin-bottom: 36px;
+}
+
+/* ── SECTION 6: AUTHORS ── */
+.authors-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  margin: 40px 0 0;
+}
+
+.author-card {
+  background: #fff;
+  padding: 36px 32px;
+}
+
+.author-photo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  filter: grayscale(20%);
+}
+
+.author-card h3 {
+  color: var(--green);
+  font-size: 1.25rem;
+  margin-bottom: 4px;
+}
+
+.author-role {
+  font-size: 0.75rem;
+  color: #aaa;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.author-card p {
+  font-size: 0.88rem;
+  color: var(--mid);
+  line-height: 1.65;
+}
+
+blockquote {
+  border-left: 2px solid var(--amber);
+  padding: 20px 24px;
+  margin: 40px 0;
+  background: var(--cream);
+}
+
+blockquote p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #1a1a1a;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+blockquote cite {
+  font-size: 0.78rem;
+  color: #888;
+  font-style: normal;
+  letter-spacing: 0.06em;
+}
+
+.authors-bullets {
+  list-style: none;
+  margin-top: 24px;
+}
+
+.authors-bullets li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--mid);
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.authors-bullets li::before {
+  content: '·';
+  color: var(--amber);
+  font-size: 1.5rem;
+  line-height: 0;
+  margin-top: 4px;
+}
+
+/* ── SECTION 7: FINAL CTA ── */
+.final-cta-section {
+  background: url('https://uk.niron-ig.com/consultation-bg.jpg?v=3') center center / cover no-repeat;
+  position: relative;
+  padding: 80px 0;
+}
+
+.final-cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(1,22,24,0.82);
+}
+
+.final-cta-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 64px;
+  align-items: center;
+}
+
+.final-cta-copy { color: #fff; }
+
+.final-cta-copy h2 {
+  color: #fff;
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  margin-bottom: 14px;
+}
+
+.final-cta-copy p {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.9rem;
+}
+
+/* ── FAQ ── */
+.faq-section { background: var(--cream); padding: 80px 0; }
+
+.faq-list { margin-top: 40px; }
+
+details { border-bottom: 1px solid var(--border); }
+details:first-of-type { border-top: 1px solid var(--border); }
+
+summary {
+  padding: 20px 0;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+summary::-webkit-details-marker { display: none; }
+
+summary::after {
+  content: '+';
+  color: var(--amber);
+  font-size: 1.4rem;
+  font-weight: 300;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+details[open] summary::after { transform: rotate(45deg); }
+
+details div {
+  padding: 0 0 20px;
+  font-size: 0.9rem;
+  color: var(--mid);
+  line-height: 1.65;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: #0d0d0d;
+  color: rgba(255,255,255,0.3);
+  text-align: center;
+  padding: 48px 24px;
+  font-size: 0.72rem;
+  line-height: 1.9;
+}
+
+footer strong {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+footer a { color: rgba(255,255,255,0.4); }
+footer a:hover { color: rgba(255,255,255,0.7); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .hero__inner { grid-template-columns: 1fr; padding: 40px 24px 48px; }
+  .hero__copy { order: 1; }
+  .form-card { order: 2; }
+  .hero__h1 { font-size: 2.4rem; }
+
+  .paths-grid { grid-template-columns: 1fr; }
+  .inside-list { grid-template-columns: 1fr; }
+  .authors-grid { grid-template-columns: 1fr; }
+  .final-cta-inner { grid-template-columns: 1fr; }
+  .final-cta-copy { margin-bottom: 0; }
+
+  .nav { padding: 0 20px; }
+  .container { padding: 0 24px; }
+  .section { padding: 56px 0; }
+}
+
+@media (max-width: 540px) {
+  .form-card { padding: 24px 20px; }
+  .nav-cta { font-size: 0.65rem; padding: 8px 14px; }
+}
 </style>
 </head>
 <body>
 
-<!-- Trust bar -->
-<div class="trust-bar">
-  <span>In Cyprus since 2022</span> &nbsp;·&nbsp; [120+] transactions in Cyprus &nbsp;·&nbsp; <span>Republic of Cyprus only</span>
-</div>
+<!-- ── NAV ── -->
+<nav class="nav">
+  <a href="https://uk.niron-ig.com" class="nav-logo">
+    <span class="nav-logo-main">NIRON</span>
+    <span class="nav-logo-sub">INVEST GROUP</span>
+  </a>
+  <a href="#final-cta" class="nav-cta">Get the free guide</a>
+</nav>
 
-<!-- ═══════════════════════════════════════
-     SECTION 1: HERO + FORM
-═══════════════════════════════════════ -->
-<section id="hero">
-  <div class="container">
-    <div class="hero-inner">
+<!-- ═══════════════════════════════════
+     SECTION 1: HERO
+════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero__bg"></div>
+  <div class="hero__overlay"></div>
 
-      <!-- Left: copy -->
-      <div class="hero-copy">
-        <p class="eyebrow">FREE GUIDE · UK EDITION 2026/27</p>
-        <h1>Cyprus, in the right order.</h1>
-        <p class="hero-subtitle">The UK Investor's Guide to Cyprus: property, residency and tax for British buyers. What the law allows, what it costs, and what to settle before you sign.</p>
-        <p class="hero-support">30 pages. Written by advisers who live in Paphos. No price lists.</p>
+  <div class="hero__inner">
 
-        <!-- Guide mockup (desktop only) -->
-        <div class="guide-mockup">
-          <div class="guide-mockup-title">Cyprus, in the right order.</div>
-          <div class="guide-mockup-sub">UK INVESTOR'S GUIDE · 2026/27</div>
+    <!-- Left copy -->
+    <div class="hero__copy">
+      <p class="hero__eyebrow">Free Guide · UK Edition 2026/27</p>
+      <h1 class="hero__h1">Cyprus, in the right order.</h1>
+      <p class="hero__subtitle">The UK Investor's Guide to Cyprus: property, residency and tax for British buyers. What the law allows, what it costs, and what to settle before you sign.</p>
+      <p class="hero__support">30 pages. Written by advisers who live in Paphos. No price lists.</p>
+      <ul class="hero__bullets">
+        <li>In Cyprus since 2022</li>
+        <li>[120+] transactions in Cyprus</li>
+        <li>Republic of Cyprus only</li>
+      </ul>
+    </div>
+
+    <!-- Right form -->
+    <div class="form-card" id="hero-form-card">
+      <p class="form-card__title">Get the free guide</p>
+      <p class="form-card__sub">Free PDF, sent to your inbox. No calls unless you ask.</p>
+
+      <form id="guide-form-hero" novalidate>
+        <div class="form-field">
+          <label for="h-name">First name</label>
+          <input type="text" id="h-name" name="name" placeholder="Your first name" required autocomplete="given-name">
         </div>
-      </div>
 
-      <!-- Right: form -->
-      <div class="form-card-wrap">
-        <div class="form-card" id="hero-form-card">
-          <span class="form-card-label">Get the free guide</span>
+        <div class="form-field">
+          <label for="h-email">Email address</label>
+          <input type="email" id="h-email" name="email" placeholder="you@example.com" required autocomplete="email">
+        </div>
 
-          <form id="guide-form-hero" novalidate>
-            <div class="form-group">
-              <label for="hero-name">First name</label>
-              <input type="text" id="hero-name" name="name" placeholder="Your first name" required autocomplete="given-name">
-            </div>
-
-            <div class="form-group">
-              <label for="hero-email">Email address</label>
-              <input type="email" id="hero-email" name="email" placeholder="you@example.com" required autocomplete="email">
-            </div>
-
-            <div class="form-group">
-              <span class="path-label">Which path fits you best? <span style="color:var(--amber)">*</span></span>
-              <div class="path-options">
-                <label class="path-option">
-                  <input type="radio" name="hero-path" value="Second home" required>
-                  <div class="path-option-text">
-                    <strong>Second home</strong>
-                    <span>A place in the sun. You stay UK resident.</span>
-                  </div>
-                </label>
-                <label class="path-option">
-                  <input type="radio" name="hero-path" value="Relocation">
-                  <div class="path-option-text">
-                    <strong>Relocation</strong>
-                    <span>You move your life and tax residency to Cyprus.</span>
-                  </div>
-                </label>
-                <label class="path-option">
-                  <input type="radio" name="hero-path" value="Investment">
-                  <div class="path-option-text">
-                    <strong>Investment</strong>
-                    <span>Your capital works. You live where you like.</span>
-                  </div>
-                </label>
-                <label class="path-option">
-                  <input type="radio" name="hero-path" value="Not sure yet">
-                  <div class="path-option-text">
-                    <strong>Not sure yet</strong>
-                    <span></span>
-                  </div>
-                </label>
+        <div class="form-field">
+          <span class="path-label">Which path fits you best? <span style="color:var(--amber)">*</span></span>
+          <div class="path-options">
+            <label class="path-opt">
+              <input type="radio" name="h-path" value="Second home" required>
+              <div class="path-opt-label">
+                <strong>Second home</strong>
+                <span>A place in the sun. You stay UK resident.</span>
               </div>
-            </div>
-
-            <div class="consent-row">
-              <input type="checkbox" id="hero-marketing" name="marketing">
-              <span>Also send me occasional emails about buying in Cyprus. Unsubscribe any time.</span>
-            </div>
-
-            <button type="submit" class="btn-primary">Send me the guide</button>
-            <p class="form-note">Free PDF, sent to your inbox. We won't call you unless you ask us to. <a href="#" onclick="return false;">[Privacy policy]</a></p>
-          </form>
-
-          <div class="form-success" id="hero-success">
-            <h3>Your guide is on its way.</h3>
-            <p>Check your inbox — it should arrive within a few minutes.</p>
+            </label>
+            <label class="path-opt">
+              <input type="radio" name="h-path" value="Relocation">
+              <div class="path-opt-label">
+                <strong>Relocation</strong>
+                <span>You move your life and tax residency to Cyprus.</span>
+              </div>
+            </label>
+            <label class="path-opt">
+              <input type="radio" name="h-path" value="Investment">
+              <div class="path-opt-label">
+                <strong>Investment</strong>
+                <span>Your capital works. You live where you like.</span>
+              </div>
+            </label>
+            <label class="path-opt">
+              <input type="radio" name="h-path" value="Not sure yet">
+              <div class="path-opt-label">
+                <strong>Not sure yet</strong>
+                <span></span>
+              </div>
+            </label>
           </div>
         </div>
-      </div>
 
+        <div class="check-row">
+          <input type="checkbox" id="h-marketing" name="marketing">
+          <span>Also send me occasional emails about buying in Cyprus. Unsubscribe any time.</span>
+        </div>
+
+        <button type="submit" class="btn-submit">Send me the guide</button>
+        <p class="form-note">Free PDF, sent to your inbox. We won't call you unless you ask us to. <a href="https://uk.niron-ig.com/privacy.html">[Privacy policy]</a></p>
+      </form>
+
+      <div class="form-success" id="hero-success">
+        <h3>Your guide is on its way.</h3>
+        <p>Check your inbox — it should arrive within a few minutes.</p>
+      </div>
     </div>
+
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- ═══════════════════════════════════
      SECTION 2: THE PROBLEM OF ORDER
-═══════════════════════════════════════ -->
-<section id="problem">
-  <div class="container" style="max-width:760px;">
+════════════════════════════════════ -->
+<section class="section section--white">
+  <div class="container container--narrow">
+    <p class="section-eyebrow">Why order matters</p>
     <h2>The expensive mistakes are rarely about the property.<br>They're about the order.</h2>
 
     <div class="problem-steps">
-
       <div class="problem-step">
-        <div class="step-number">1</div>
-        <div class="step-content">
+        <div class="step-num">1</div>
+        <div class="step-body">
           <strong>Tax.</strong>
           <p>Cyprus non-dom status starts on the day you become tax resident. It doesn't reach back. A gain realised a month too early isn't protected.</p>
         </div>
       </div>
-
       <div class="problem-step">
-        <div class="step-number">2</div>
-        <div class="step-content">
+        <div class="step-num">2</div>
+        <div class="step-body">
           <strong>Contract.</strong>
           <p>Your sale contract should be lodged with the Land Registry within six months of signing. That is what protects you if a developer tries to mortgage or resell your property.</p>
         </div>
       </div>
-
       <div class="problem-step">
-        <div class="step-number">3</div>
-        <div class="step-content">
+        <div class="step-num">3</div>
+        <div class="step-body">
           <strong>Handover.</strong>
           <p>The snagging inspection belongs before you sign the handover protocol. Once you've signed, defects are harder to put right.</p>
         </div>
       </div>
-
     </div>
 
     <p class="section-close">The guide sets out the right sequence for your situation, step by step.</p>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- ═══════════════════════════════════
      SECTION 3: THREE PATHS
-═══════════════════════════════════════ -->
-<section id="paths">
+════════════════════════════════════ -->
+<section class="section section--cream">
   <div class="container">
+    <p class="section-eyebrow">Your situation</p>
     <h2>Start with your path</h2>
 
     <div class="paths-grid">
-
       <div class="path-card">
+        <p class="path-card__num">01</p>
         <h3>Second home</h3>
         <p>You want a place for holidays, family visits and possibly rental income, and you're staying UK resident.</p>
-        <p class="path-chapters">START WITH CHAPTERS 01, 05, 06 AND 07</p>
+        <p class="path-card__chapters">Start with chapters 01, 05, 06 and 07</p>
       </div>
-
       <div class="path-card">
+        <p class="path-card__num">02</p>
         <h3>Relocation</h3>
         <p>You're considering moving your life and tax residency to Cyprus.</p>
-        <p class="path-chapters">READ IT ALL, STARTING WITH CHAPTERS 02 AND 03</p>
+        <p class="path-card__chapters">Read it all, starting with chapters 02 and 03</p>
       </div>
-
       <div class="path-card">
+        <p class="path-card__num">03</p>
         <h3>Investment</h3>
         <p>Your goal is capital growth or rental income. You may move, but you don't have to.</p>
-        <p class="path-chapters">FOCUS ON CHAPTERS 03, 06 AND 07</p>
+        <p class="path-card__chapters">Focus on chapters 03, 06 and 07</p>
       </div>
-
     </div>
 
     <div class="paths-cta">
-      <a href="#final-cta" class="btn-secondary">Get the guide for my path</a>
+      <a href="#final-cta" class="btn-outline">Get the guide for my path</a>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- ═══════════════════════════════════
      SECTION 4: WHAT'S INSIDE
-═══════════════════════════════════════ -->
-<section id="inside">
+════════════════════════════════════ -->
+<section class="section section--white">
   <div class="container">
+    <p class="section-eyebrow">The guide</p>
     <h2>What's inside</h2>
 
     <ul class="inside-list">
@@ -853,15 +967,15 @@ fbq('track', 'PageView');
       <li>Ten red flags and ten questions. A checklist for any developer or adviser, whoever you buy with.</li>
       <li>After the keys. Snagging, letting, and choosing English law for your Cyprus will.</li>
     </ul>
-
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- ═══════════════════════════════════
      SECTION 5: NOT FOR YOU IF
-═══════════════════════════════════════ -->
-<section id="filter">
-  <div class="container" style="max-width:680px;">
+════════════════════════════════════ -->
+<section class="section section--cream">
+  <div class="container container--tight">
+    <p class="section-eyebrow">Who it's written for</p>
     <h2>This guide probably isn't for you if…</h2>
 
     <ul class="filter-list">
@@ -872,92 +986,103 @@ fbq('track', 'PageView');
     </ul>
 
     <p class="filter-close">If none of these apply, it was written for you.</p>
-
-    <a href="#final-cta" class="btn-secondary">Send me the guide</a>
+    <a href="#final-cta" class="btn-outline">Send me the guide</a>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- ═══════════════════════════════════
      SECTION 6: AUTHORS
-═══════════════════════════════════════ -->
-<section id="authors">
+════════════════════════════════════ -->
+<section class="section section--white">
   <div class="container">
-    <div class="authors-inner">
+    <p class="section-eyebrow">Who you will be reading</p>
+    <h2>Written by people who bought here first</h2>
 
-      <div class="authors-copy">
-        <h2>Written by people who bought here first</h2>
+    <p style="max-width:600px;font-size:0.95rem;color:var(--mid);margin-bottom:36px;line-height:1.7;">Karolina Lewinska and Sebastian Bruski moved to Cyprus in 2022. Sebastian made his first purchase on the island in 2017, before Niron existed. Every market they recommend, they have invested in themselves.</p>
 
-        <p style="margin-top:20px; font-size:0.95rem; color:var(--mid); line-height:1.7;">
-          Karolina Lewinska and Sebastian Bruski moved to Cyprus in 2022. Sebastian made his first purchase on the island in 2017, before Niron existed. Every market they recommend, they have invested in themselves.
-        </p>
-
-        <blockquote>
-          <p>"If I wouldn't put my own money in it, I won't put yours in it. That rule has cost us projects. It has never cost us a client."</p>
-          <cite>— Sebastian Bruski</cite>
-        </blockquote>
-
-        <ul class="authors-bullets">
-          <li>An independent advisory team. Not an estate agency.</li>
-          <li>Republic of Cyprus only. Never the north.</li>
-          <li>Not tax or legal advisers: we introduce licensed specialists.</li>
-        </ul>
+    <div class="authors-grid">
+      <div class="author-card">
+        <img src="https://uk.niron-ig.com/karolina-lp.jpg" alt="Karolina Lewinska — NIRON Invest Group" class="author-photo">
+        <h3>Karolina Lewinska</h3>
+        <p class="author-role">Co-Founder &amp; Advisory Director</p>
+        <p>Living and working permanently in Paphos, Cyprus since 2022. Karolina brings a Family Office approach to international property acquisition — combining meticulous legal due diligence with a deep understanding of the personal and financial objectives of high-net-worth buyers.</p>
       </div>
-
-      <div class="authors-photo">
-        [Photo of Karolina &amp; Sebastian in Cyprus]
+      <div class="author-card">
+        <img src="https://uk.niron-ig.com/sebastian-lp.jpg" alt="Sebastian Bruski — NIRON Invest Group" class="author-photo">
+        <h3>Sebastian Bruski</h3>
+        <p class="author-role">Co-Founder &amp; Investment Director</p>
+        <p>With operational roots in Cyprus since 2017 and permanent residency established in 2022, Sebastian oversees transaction structuring, developer vetting, and capital deployment strategy. His background in business development and international investment means he approaches every acquisition from the perspective of risk-adjusted return and long-term capital preservation.</p>
       </div>
-
     </div>
+
+    <blockquote>
+      <p>"If I wouldn't put my own money in it, I won't put yours in it. That rule has cost us projects. It has never cost us a client."</p>
+      <cite>— Sebastian Bruski</cite>
+    </blockquote>
+
+    <ul class="authors-bullets">
+      <li>An independent advisory team. Not an estate agency.</li>
+      <li>Republic of Cyprus only. Never the north.</li>
+      <li>Not tax or legal advisers: we introduce licensed specialists.</li>
+    </ul>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- ═══════════════════════════════════
      SECTION 7A: FINAL CTA
-═══════════════════════════════════════ -->
-<section id="final-cta">
-  <div class="container">
-    <h2>Read it before you speak to anyone selling you Cyprus.<br>Including us.</h2>
-    <p class="support-text">30 pages. Free. Written for British buyers in 2026/27.</p>
+════════════════════════════════════ -->
+<section class="final-cta-section" id="final-cta">
+  <div class="final-cta-overlay"></div>
+  <div class="final-cta-inner">
 
-    <div class="final-form-wrap" id="final-form-card">
+    <div class="final-cta-copy">
+      <p class="section-eyebrow" style="color:var(--amber);">The guide</p>
+      <h2>Read it before you speak to anyone selling you Cyprus.<br>Including us.</h2>
+      <p>30 pages. Free. Written for British buyers in 2026/27.</p>
+    </div>
+
+    <div class="form-card" id="final-form-card">
+      <p class="form-card__title">Get the free guide</p>
+      <p class="form-card__sub">Free PDF, sent to your inbox. No calls unless you ask.</p>
+
       <form id="guide-form-bottom" novalidate>
-        <div class="form-group">
-          <label for="bottom-name">First name</label>
-          <input type="text" id="bottom-name" name="name" placeholder="Your first name" required autocomplete="given-name">
+        <div class="form-field">
+          <label for="b-name">First name</label>
+          <input type="text" id="b-name" name="name" placeholder="Your first name" required autocomplete="given-name">
         </div>
 
-        <div class="form-group">
-          <label for="bottom-email">Email address</label>
-          <input type="email" id="bottom-email" name="email" placeholder="you@example.com" required autocomplete="email">
+        <div class="form-field">
+          <label for="b-email">Email address</label>
+          <input type="email" id="b-email" name="email" placeholder="you@example.com" required autocomplete="email">
         </div>
 
-        <div class="form-group">
+        <div class="form-field">
           <span class="path-label">Which path fits you best? <span style="color:var(--amber)">*</span></span>
           <div class="path-options">
-            <label class="path-option">
-              <input type="radio" name="bottom-path" value="Second home" required>
-              <div class="path-option-text">
+            <label class="path-opt">
+              <input type="radio" name="b-path" value="Second home" required>
+              <div class="path-opt-label">
                 <strong>Second home</strong>
                 <span>A place in the sun. You stay UK resident.</span>
               </div>
             </label>
-            <label class="path-option">
-              <input type="radio" name="bottom-path" value="Relocation">
-              <div class="path-option-text">
+            <label class="path-opt">
+              <input type="radio" name="b-path" value="Relocation">
+              <div class="path-opt-label">
                 <strong>Relocation</strong>
                 <span>You move your life and tax residency to Cyprus.</span>
               </div>
             </label>
-            <label class="path-option">
-              <input type="radio" name="bottom-path" value="Investment">
-              <div class="path-option-text">
+            <label class="path-opt">
+              <input type="radio" name="b-path" value="Investment">
+              <div class="path-opt-label">
                 <strong>Investment</strong>
                 <span>Your capital works. You live where you like.</span>
               </div>
             </label>
-            <label class="path-option">
-              <input type="radio" name="bottom-path" value="Not sure yet">
-              <div class="path-option-text">
+            <label class="path-opt">
+              <input type="radio" name="b-path" value="Not sure yet">
+              <div class="path-opt-label">
                 <strong>Not sure yet</strong>
                 <span></span>
               </div>
@@ -965,13 +1090,13 @@ fbq('track', 'PageView');
           </div>
         </div>
 
-        <div class="consent-row">
-          <input type="checkbox" id="bottom-marketing" name="marketing">
+        <div class="check-row">
+          <input type="checkbox" id="b-marketing" name="marketing">
           <span>Also send me occasional emails about buying in Cyprus. Unsubscribe any time.</span>
         </div>
 
-        <button type="submit" class="btn-primary">Send me the guide</button>
-        <p class="form-note">Free PDF, sent to your inbox. We won't call you unless you ask us to. <a href="#" onclick="return false;">[Privacy policy]</a></p>
+        <button type="submit" class="btn-submit">Send me the guide</button>
+        <p class="form-note">Free PDF, sent to your inbox. We won't call you unless you ask us to. <a href="https://uk.niron-ig.com/privacy.html">[Privacy policy]</a></p>
       </form>
 
       <div class="form-success" id="bottom-success">
@@ -979,113 +1104,101 @@ fbq('track', 'PageView');
         <p>Check your inbox — it should arrive within a few minutes.</p>
       </div>
     </div>
+
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- ═══════════════════════════════════
      SECTION 7B: FAQ
-═══════════════════════════════════════ -->
-<section id="faq">
-  <div class="container" style="max-width:680px;">
+════════════════════════════════════ -->
+<section class="faq-section">
+  <div class="container container--tight">
+    <p class="section-eyebrow">Common questions</p>
     <h2>Questions</h2>
 
     <div class="faq-list">
-
       <details>
         <summary>Is the guide really free?</summary>
-        <p>Yes. No payment and no card details. We're paid by developers, not by buyers, and we explain how in chapter 10.</p>
+        <div>Yes. No payment and no card details. We're paid by developers, not by buyers, and we explain how in chapter 10.</div>
       </details>
-
       <details>
         <summary>Will someone call me?</summary>
-        <p>No. We'll email you the guide. If you'd like to talk, you can book a 30-minute call yourself. [To be confirmed by Niron]</p>
+        <div>No. We'll email you the guide. If you'd like to talk, you can book a 30-minute call yourself. [To be confirmed by Niron]</div>
       </details>
-
       <details>
         <summary>Is this tax or legal advice?</summary>
-        <p>No. It explains the rules and their conditions, so you know what to ask licensed advisers in the UK and in Cyprus.</p>
+        <div>No. It explains the rules and their conditions, so you know what to ask licensed advisers in the UK and in Cyprus.</div>
       </details>
-
       <details>
         <summary>Do you work in Northern Cyprus?</summary>
-        <p>No. We work only in the Republic of Cyprus.</p>
+        <div>No. We work only in the Republic of Cyprus.</div>
       </details>
-
       <details>
         <summary>How up to date is it?</summary>
-        <p>Law and rates as of [month of publication] 2026. We update the guide when the rules change.</p>
+        <div>Law and rates as of [month of publication] 2026. We update the guide when the rules change.</div>
       </details>
-
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- ═══════════════════════════════════
      FOOTER
-═══════════════════════════════════════ -->
+════════════════════════════════════ -->
 <footer>
+  <strong>NIRON INVEST GROUP</strong>
   <p>This guide is for general information and education only. Niron Invest Group does not provide tax, legal or financial advice. Tax and immigration outcomes depend on individual circumstances and must be confirmed with licensed advisers in the UK and Cyprus. Property values can fall as well as rise.</p>
-  <p style="margin-top:12px;">Niron Invest Group · [registered company name and address], Paphos, Cyprus · <a href="#">[Privacy policy]</a> · <a href="#" id="cookie-settings-link">[Cookie settings]</a></p>
+  <p style="margin-top:14px;">Niron Invest Group · [registered company name and address], Paphos, Cyprus · <a href="https://uk.niron-ig.com/privacy.html">Privacy policy</a> · <a href="#" id="cookie-settings-link">Cookie settings</a></p>
 </footer>
 
-<!-- ═══════════════════════════════════════
-     SCRIPTS
-═══════════════════════════════════════ -->
+<!-- ── SCRIPTS ── -->
 <script>
-(function() {
+(function(){
   'use strict';
 
-  function generateEventId() {
-    return 'ev_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+  function uid(){
+    return 'ev_' + Date.now() + '_' + Math.random().toString(36).substr(2,9);
   }
 
-  async function submitGuideForm(e, formId) {
+  function handleSubmit(e, formId){
     e.preventDefault();
-
     var form = e.target;
     var btn = form.querySelector('button[type="submit"]');
-    var successEl = document.getElementById(formId === 'guide-form-hero' ? 'hero-success' : 'bottom-success');
+    var isHero = formId === 'guide-form-hero';
+    var prefix = isHero ? 'h' : 'b';
+    var successEl = document.getElementById(isHero ? 'hero-success' : 'bottom-success');
 
-    // Get values
-    var prefix = formId === 'guide-form-hero' ? 'hero' : 'bottom';
-    var nameEl = form.querySelector('[name="name"]');
+    var nameEl  = form.querySelector('[name="name"]');
     var emailEl = form.querySelector('[name="email"]');
-    var pathEl = form.querySelector('[name="' + prefix + '-path"]:checked');
-    var marketingEl = form.querySelector('[name="marketing"]');
+    var pathEl  = form.querySelector('[name="' + prefix + '-path"]:checked');
+    var mktEl   = form.querySelector('[name="marketing"]');
 
-    // Validate
-    if (!nameEl.value.trim()) {
-      nameEl.focus();
+    nameEl.setCustomValidity('');
+    emailEl.setCustomValidity('');
+
+    if(!nameEl.value.trim()){
       nameEl.setCustomValidity('Please enter your first name.');
       nameEl.reportValidity();
       return;
     }
-    nameEl.setCustomValidity('');
-
-    if (!emailEl.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value)) {
-      emailEl.focus();
+    if(!emailEl.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value)){
       emailEl.setCustomValidity('Please enter a valid email address.');
       emailEl.reportValidity();
       return;
     }
-    emailEl.setCustomValidity('');
-
-    if (!pathEl) {
+    if(!pathEl){
       alert('Please select which path fits you best.');
       return;
     }
 
-    // Disable button
     btn.disabled = true;
     btn.textContent = 'Sending…';
 
-    var eventId = generateEventId();
-
+    var eventId = uid();
     var payload = {
       name: nameEl.value.trim(),
       email: emailEl.value.trim(),
       goal: pathEl.value,
-      marketing_consent: marketingEl ? marketingEl.checked : false,
+      marketing_consent: mktEl ? mktEl.checked : false,
       source: 'uk.niron-ig.com · Cyprus Guide',
       consent: true,
       message: '',
@@ -1097,55 +1210,36 @@ fbq('track', 'PageView');
       }
     };
 
-    try {
-      await fetch('https://crm.niron-ig.com/api/leads/uk-guide', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-        mode: 'no-cors'
-      });
-    } catch(_) {}
+    fetch('https://crm.niron-ig.com/api/leads/uk-guide', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify(payload),
+      mode: 'no-cors'
+    }).catch(function(){});
 
-    // Fire Meta Pixel
-    if (typeof fbq === 'function') {
-      fbq('track', 'Lead', {
+    if(typeof fbq === 'function'){
+      fbq('track','Lead',{
         content_name: 'UK Guide Download',
         content_category: pathEl.value
-      }, { eventID: eventId });
+      },{eventID: eventId});
     }
 
-    // Show success
     form.style.display = 'none';
     successEl.style.display = 'block';
   }
 
-  // Cookie settings link
-  document.addEventListener('DOMContentLoaded', function() {
-    var cookieLink = document.getElementById('cookie-settings-link');
-    if (cookieLink) {
-      cookieLink.addEventListener('click', function(e) {
-        e.preventDefault();
-        if (window.Cookiebot) window.Cookiebot.show();
-      });
-    }
-  });
+  var hForm = document.getElementById('guide-form-hero');
+  var bForm = document.getElementById('guide-form-bottom');
+  if(hForm) hForm.addEventListener('submit', function(e){ handleSubmit(e,'guide-form-hero'); });
+  if(bForm) bForm.addEventListener('submit', function(e){ handleSubmit(e,'guide-form-bottom'); });
 
-  // Attach form handlers
-  var heroForm = document.getElementById('guide-form-hero');
-  var bottomForm = document.getElementById('guide-form-bottom');
-
-  if (heroForm) {
-    heroForm.addEventListener('submit', function(e) {
-      submitGuideForm(e, 'guide-form-hero');
+  var cookieLink = document.getElementById('cookie-settings-link');
+  if(cookieLink){
+    cookieLink.addEventListener('click', function(e){
+      e.preventDefault();
+      if(window.Cookiebot) window.Cookiebot.show();
     });
   }
-
-  if (bottomForm) {
-    bottomForm.addEventListener('submit', function(e) {
-      submitGuideForm(e, 'guide-form-bottom');
-    });
-  }
-
 })();
 </script>
 
