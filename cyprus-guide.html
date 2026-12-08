@@ -89,6 +89,7 @@ body {
   min-height: 100vh;
   display: flex;
   align-items: center;
+  justify-content: center;
   padding-top: 60px;
 }
 
@@ -101,19 +102,17 @@ body {
 .hero__overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    110deg,
-    rgba(5,20,22,.83) 0%,
-    rgba(5,20,22,.68) 45%,
-    rgba(5,20,22,.28) 100%
-  );
+  background: rgba(5,20,22,.58);
 }
 
 .hero__body {
   position: relative;
   z-index: 2;
-  padding: 80px 44px 80px 8vw;
-  max-width: 700px;
+  padding: 80px 44px;
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+  width: 100%;
 }
 
 .hero__eyebrow {
@@ -160,6 +159,7 @@ body {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .btn-amber {
