@@ -557,12 +557,22 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
 }
 .notforyou__olive {
   position: absolute;
-  right: -20px;
-  top: -30px;
-  width: 380px;
+  right: -30px;
+  top: -20px;
+  width: 420px;
   height: auto;
   pointer-events: none;
-  opacity: .22;
+  opacity: .28;
+}
+.notforyou__grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 .notforyou__inner { position: relative; z-index: 2; max-width: 680px; }
 .notforyou__eyebrow {
@@ -942,6 +952,7 @@ details.faq__item[open] summary::after { content: '−'; }
   .authors__grid { grid-template-columns: 1fr; gap: 52px; }
   .authors__bullets { grid-template-columns: 1fr; gap: 20px; }
   .notforyou__olive { width: 200px; right: -20px; }
+  .notforyou__grid { grid-template-columns: 1fr; gap: 36px; }
   .footer { padding: 44px 20px; }
   .footer__top { flex-direction: column; align-items: flex-start; }
 }
@@ -1134,18 +1145,22 @@ details.faq__item[open] summary::after { content: '−'; }
 
 <!-- NOT FOR YOU IF -->
 <section class="notforyou">
-  <img src="https://uk.niron-ig.com/olive-bg.jpg" class="notforyou__olive" alt="" aria-hidden="true">
-  <div class="notforyou__inner">
-    <span class="notforyou__eyebrow">Who it's written for</span>
-    <h2 class="notforyou__h2">This guide probably <em>isn't for you if…</em></h2>
-    <ul class="notforyou__list">
-      <li>you plan to finance 80–90% of the purchase with a mortgage</li>
-      <li>you want to spend most of the year in the UK and stop paying UK tax</li>
-      <li>you're looking for a quick flip or a guaranteed outcome</li>
-      <li>your budget is below €150,000</li>
-    </ul>
-    <span class="notforyou__close">If none of these apply, it was written for you.</span>
-    <a href="#lead-bar" class="btn" style="background:var(--green);color:#fff;border-color:var(--green);">Send me the guide →</a>
+  <img src="https://uk.niron-ig.com/olive-deco.png" class="notforyou__olive" alt="" aria-hidden="true">
+  <div class="notforyou__grid">
+    <div>
+      <span class="notforyou__eyebrow">Who it's written for</span>
+      <h2 class="notforyou__h2">This guide probably <em>isn't for you if…</em></h2>
+    </div>
+    <div>
+      <ul class="notforyou__list">
+        <li>you plan to finance 80–90% of the purchase with a mortgage</li>
+        <li>you want to spend most of the year in the UK and stop paying UK tax</li>
+        <li>you're looking for a quick flip or a guaranteed outcome</li>
+        <li>your budget is below €150,000</li>
+      </ul>
+      <span class="notforyou__close">If none of these apply, it was written for you.</span>
+      <a href="#lead-bar" class="btn" style="background:var(--green);color:#fff;border-color:var(--green);">Send me the guide →</a>
+    </div>
   </div>
 </section>
 
