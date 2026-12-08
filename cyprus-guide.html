@@ -892,51 +892,72 @@ details.faq__item[open] summary::after { content: '−'; }
 .faq__answer { padding: 0 0 24px; font-size: 15px; color: var(--text-mid); line-height: 1.75; max-width: 700px; }
 
 /* ── FOOTER ───────────────────────── */
-.footer { background: var(--green-dark); padding: 56px 44px; }
+.footer {
+  background: var(--green-dark);
+  padding: 52px 0;
+}
+.footer__inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 44px;
+}
 .footer__top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 20px;
-  padding-bottom: 28px;
+  gap: 24px;
+  padding-bottom: 32px;
   border-bottom: 1px solid rgba(255,255,255,.1);
-  margin-bottom: 20px;
+  margin-bottom: 28px;
 }
-.footer__logo img { height: 36px; width: auto; display: block; }
+.footer__logo { flex-shrink: 0; }
+.footer__logo img { height: 52px; width: auto; display: block; }
 .footer__tagline {
-  font-family: var(--ff-serif);
+  font-family: var(--ff-georgia);
   font-style: normal;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 20px;
   color: #fff;
-  letter-spacing: 0;
+  text-align: center;
+  flex: 1;
 }
 .footer__tagline em {
+  font-family: var(--ff-serif);
   font-style: italic;
+  font-weight: 300;
   color: var(--amber);
 }
-.footer__links { display: flex; gap: 24px; list-style: none; }
+.footer__links {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  align-items: center;
+  flex-shrink: 0;
+}
+.footer__links li + li::before {
+  content: '·';
+  color: rgba(255,255,255,.25);
+  margin-right: 8px;
+}
 .footer__links a {
   font-family: var(--ff-sans);
   font-size: 11px;
   font-weight: 400;
-  letter-spacing: 2px;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
   color: rgba(255,255,255,.4);
   text-decoration: none;
-  text-underline-offset: 3px;
   transition: color .2s;
 }
-.footer__links a:hover { color: rgba(255,255,255,.75); text-decoration: underline; }
+.footer__links a:hover { color: rgba(255,255,255,.75); text-decoration: underline; text-underline-offset: 3px; }
 .footer__legal {
   font-family: var(--ff-sans);
   font-weight: 300;
   font-size: 11.5px;
-  color: rgba(255,255,255,.4);
-  line-height: 1.72;
-  margin-top: 20px;
+  color: rgba(255,255,255,.38);
+  line-height: 1.75;
 }
+.footer__legal + .footer__legal { margin-top: 16px; }
 
 /* ── RESPONSIVE ───────────────────── */
 @media (max-width: 1024px) {
@@ -962,8 +983,10 @@ details.faq__item[open] summary::after { content: '−'; }
   .authors__bullets { grid-template-columns: 1fr; gap: 20px; }
   .notforyou__olive { width: 200px; right: -20px; }
   .notforyou__grid { grid-template-columns: 1fr; gap: 36px; }
-  .footer { padding: 44px 20px; }
-  .footer__top { flex-direction: column; align-items: flex-start; }
+  .footer { padding: 44px 0; }
+  .footer__inner { padding: 0 20px; }
+  .footer__top { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .footer__tagline { text-align: left; }
 }
 @media (max-width: 480px) {
   .hero__h1-line1 { font-size: 36px; }
@@ -1337,17 +1360,20 @@ details.faq__item[open] summary::after { content: '−'; }
 
 <!-- FOOTER -->
 <footer class="footer">
-  <div class="footer__top">
-    <a href="https://uk.niron-ig.com" class="footer__logo">
-      <img src="https://uk.niron-ig.com/niron-logo-amber.svg" alt="NIRON Invest Group">
-    </a>
-    <span class="footer__tagline">Where capital <em>has a foundation.</em></span>
-    <ul class="footer__links">
-      <li><a href="#">Privacy policy</a></li>
-      <li><a href="#" onclick="Cookiebot && Cookiebot.renew(); return false;">Cookie settings</a></li>
-    </ul>
+  <div class="footer__inner">
+    <div class="footer__top">
+      <a href="https://uk.niron-ig.com" class="footer__logo">
+        <img src="https://uk.niron-ig.com/niron-logo-amber.svg" alt="NIRON Invest Group">
+      </a>
+      <span class="footer__tagline">Where capital <em>has a foundation.</em></span>
+      <ul class="footer__links">
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#" onclick="if(typeof Cookiebot!=='undefined')Cookiebot.renew();return false;">Cookie settings</a></li>
+      </ul>
+    </div>
+    <p class="footer__legal">This guide is for general information and education only. Niron Invest Group does not provide tax, legal or financial advice. Tax and immigration outcomes depend on individual circumstances and must be confirmed with licensed advisers in the UK and Cyprus. Property values can fall as well as rise.</p>
+    <p class="footer__legal">Niron Invest Group · Paphos, Cyprus · <a href="#" style="color:rgba(255,255,255,.38);text-underline-offset:3px;text-decoration:underline">Privacy policy</a> · <a href="#" onclick="if(typeof Cookiebot!=='undefined')Cookiebot.renew();return false;" style="color:rgba(255,255,255,.38);text-underline-offset:3px;text-decoration:underline">Cookie settings</a></p>
   </div>
-  <p class="footer__legal">This guide is for general information and education only. Niron Invest Group does not provide tax, legal or financial advice. Tax and immigration outcomes depend on individual circumstances and must be confirmed with licensed advisers in the UK and Cyprus. Property values can fall as well as rise.<br><br>Niron Invest Group · Paphos, Cyprus · <a href="#" style="color:rgba(255,255,255,.4);text-underline-offset:3px">Privacy policy</a> · <a href="#" onclick="Cookiebot && Cookiebot.renew(); return false;" style="color:rgba(255,255,255,.4);text-underline-offset:3px">Cookie settings</a></p>
 </footer>
 
 <script>
