@@ -481,43 +481,72 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
 .paths__cta { text-align: center; }
 
 /* ── WHAT'S INSIDE ────────────────── */
-.inside { background: #fff; }
+.inside { background: var(--cream); }
 .inside__header {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  margin-bottom: 0;
   gap: 16px;
   flex-wrap: wrap;
-  padding-bottom: 32px;
+  padding-bottom: 36px;
   border-bottom: 1px solid var(--line);
+  margin-bottom: 0;
+}
+.inside__h2 {
+  font-family: var(--ff-georgia);
+  font-weight: 400;
+  font-size: clamp(32px, 3.4vw, 46px);
+  color: var(--green);
+  line-height: 1.1;
+}
+.inside__h2 em {
+  font-family: var(--ff-serif);
+  font-style: italic;
+  font-weight: 300;
+  color: var(--amber);
 }
 .inside__meta {
-  font-family: var(--ff-sans);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
+  font-family: var(--ff-serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 17px;
   color: var(--grey);
   padding-bottom: 6px;
+  text-align: right;
 }
-.inside__grid { display: grid; grid-template-columns: repeat(3,1fr); }
+.inside__grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+}
 .inside__item {
-  padding: 28px 32px 28px 0;
+  padding: 32px 36px 32px 0;
   border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+.inside__item::before {
+  content: '';
+  display: block;
+  width: 12px;
+  height: 1px;
+  background: var(--amber);
+  margin-top: 10px;
+  flex-shrink: 0;
 }
 .inside__item:nth-child(3n+2),
-.inside__item:nth-child(3n+3) { padding-left: 32px; border-left: 1px solid var(--line); }
+.inside__item:nth-child(3n+3) { padding-left: 36px; border-left: 1px solid var(--line); }
 .inside__item:nth-last-child(-n+3) { border-bottom: none; }
-.inside__item h4 {
-  font-family: var(--ff-serif);
-  font-weight: 400;
-  font-size: 20px;
-  color: var(--green);
-  margin-bottom: 8px;
-  line-height: 1.25;
+.inside__item p {
+  font-size: 14px;
+  color: var(--text-mid);
+  line-height: 1.72;
 }
-.inside__item p { font-size: 14px; color: var(--text-mid); line-height: 1.7; }
+.inside__item p strong {
+  font-family: var(--ff-sans);
+  font-weight: 400;
+  color: var(--text);
+}
 
 /* ── NOT FOR YOU IF ───────────────── */
 .notforyou {
@@ -1071,39 +1100,30 @@ details.faq__item[open] summary::after { content: '−'; }
   <div class="container">
     <span class="eyebrow">The guide</span>
     <div class="inside__header">
-      <h2 class="h2">
-        <span class="h-georgia">What's inside</span>
-      </h2>
-      <span class="inside__meta">30 pages · PDF · 6 chapters</span>
+      <h2 class="inside__h2">What's <em>inside</em></h2>
+      <span class="inside__meta">30 pages, free PDF. UK edition 2026/27.</span>
     </div>
     <div class="inside__grid">
       <div class="inside__item">
-        <h4>Brexit, in plain English</h4>
-        <p>Permission to acquire, the 90-day rule, and Permanent Residency: €300,000 invested and €50,000 a year of income from abroad. Both, not either.</p>
+        <p><strong>Brexit, in plain English.</strong> Permission to acquire, the 90-day rule, and Permanent Residency: €300,000 invested and €50,000 a year of income from abroad. Both, not either.</p>
       </div>
       <div class="inside__item">
-        <h4>What it really costs</h4>
-        <p>When you pay 5% VAT and when 19%, why there's no stamp duty on contracts signed from 2026, and what to add to the price.</p>
+        <p><strong>What it really costs.</strong> When you pay 5% VAT and when 19%, why stamp duty no longer applies from 2026, and what to add to the price.</p>
       </div>
       <div class="inside__item">
-        <h4>What Cyprus taxes, and what it doesn't</h4>
-        <p>Every benefit is listed next to the conditions you must meet.</p>
+        <p><strong>What Cyprus taxes, and what it doesn't.</strong> Every benefit is listed next to the conditions you must meet.</p>
       </div>
       <div class="inside__item">
-        <h4>Leaving the UK properly</h4>
-        <p>The questions to ask your UK tax adviser: the Statutory Residence Test, split-year treatment and inheritance tax after April 2025.</p>
+        <p><strong>Leaving the UK properly.</strong> The Statutory Residence Test, split-year treatment and inheritance tax after April 2025.</p>
       </div>
       <div class="inside__item">
-        <h4>Where to buy</h4>
-        <p>Paphos, Limassol, Larnaca or Ayia Napa, matched to your path.</p>
+        <p><strong>Where to buy.</strong> Paphos, Limassol, Larnaca or Ayia Napa, matched to your path.</p>
       </div>
       <div class="inside__item">
-        <h4>Ten red flags and ten questions</h4>
-        <p>A checklist for any developer or adviser, whoever you buy with.</p>
+        <p><strong>Ten red flags and ten questions.</strong> A checklist for any developer or adviser, whoever you buy with.</p>
       </div>
       <div class="inside__item">
-        <h4>After the keys</h4>
-        <p>Snagging, letting, and a Cyprus will that can choose English law for your estate.</p>
+        <p><strong>After the keys.</strong> Snagging, letting, and choosing English law for your Cyprus will.</p>
       </div>
     </div>
   </div>
