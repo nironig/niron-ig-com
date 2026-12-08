@@ -566,14 +566,10 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
   mix-blend-mode: multiply;
 }
 .notforyou__grid {
-  position: relative;
-  z-index: 2;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 64px;
   align-items: start;
-  max-width: 1200px;
-  margin: 0 auto;
 }
 .notforyou__inner { position: relative; z-index: 2; max-width: 680px; }
 .notforyou__eyebrow {
@@ -1147,6 +1143,7 @@ details.faq__item[open] summary::after { content: '−'; }
 <!-- NOT FOR YOU IF -->
 <section class="notforyou">
   <img src="https://uk.niron-ig.com/olive-deco.png" class="notforyou__olive" alt="" aria-hidden="true">
+  <div class="container" style="position:relative;z-index:2;">
   <div class="notforyou__grid">
     <div>
       <span class="notforyou__eyebrow">Who it's written for</span>
@@ -1162,6 +1159,7 @@ details.faq__item[open] summary::after { content: '−'; }
       <span class="notforyou__close">If none of these apply, it was written for you.</span>
       <a href="#lead-bar" class="btn" style="background:var(--green);color:#fff;border-color:var(--green);">Send me the guide →</a>
     </div>
+  </div>
   </div>
 </section>
 
