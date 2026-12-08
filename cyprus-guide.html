@@ -288,74 +288,86 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
 /* ── LEAD BAR ─────────────────────── */
 .lead-bar {
   background: var(--amber);
-  padding: 32px 44px;
+  padding: 56px 44px;
 }
 .lead-bar__wrap {
   max-width: 1180px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 200px 1fr;
-  gap: 40px;
-  align-items: start;
-}
-.lead-bar__label {
-  color: var(--green);
-  padding-top: 4px;
-}
-.lead-bar__title {
-  font-family: var(--ff-serif);
-  font-weight: 500;
-  font-size: 1.3rem;
-  display: block;
-  margin-bottom: 10px;
-  color: var(--green);
-}
-.lead-bar__hints {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-.lead-bar__hint {
-  display: flex;
+  grid-template-columns: 260px 1fr;
+  gap: 64px;
   align-items: center;
-  gap: 8px;
+}
+.lead-bar__left {}
+.lead-bar__title {
+  font-family: var(--ff-georgia);
+  font-weight: 400;
+  font-size: 28px;
+  color: var(--green);
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+.lead-bar__title em {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-style: italic;
+}
+.lead-bar__sub {
   font-family: var(--ff-sans);
-  font-size: 11px;
+  font-size: 13px;
+  font-weight: 300;
+  color: rgba(1,70,78,.65);
+  line-height: 1.6;
+}
+.lead-bar__right { display: flex; flex-direction: column; gap: 0; }
+.lead-bar__form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 0;
+  align-items: end;
+}
+.lead-bar__field { display: flex; flex-direction: column; }
+.lead-bar__field-label {
+  font-family: var(--ff-sans);
+  font-size: 10px;
+  font-weight: 500;
   letter-spacing: 2.5px;
   text-transform: uppercase;
-  font-weight: 500;
-  color: rgba(1,70,78,.65);
+  color: rgba(1,70,78,.55);
+  margin-bottom: 10px;
+  display: block;
 }
-.lead-bar__hint svg { width: 13px; height: 13px; fill: none; stroke: rgba(1,70,78,.55); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
-.lead-bar__right { display: flex; flex-direction: column; gap: 0; }
-.lead-bar__form { display: flex; gap: 10px; align-items: flex-start; flex-wrap: wrap; }
 .lead-bar__input {
-  background: rgba(255,255,255,.25);
-  border: 1px solid rgba(1,70,78,.3);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(1,70,78,.4);
   color: var(--green);
   font-family: var(--ff-sans);
   font-size: 14px;
   font-weight: 300;
-  padding: 12px 16px;
+  padding: 10px 0;
   outline: none;
-  flex: 1;
-  min-width: 150px;
+  width: 100%;
+  transition: border-color .2s;
 }
-.lead-bar__input::placeholder { color: rgba(1,70,78,.5); }
-.lead-bar__input:focus { background: rgba(255,255,255,.35); }
+.lead-bar__input::placeholder { color: rgba(1,70,78,.35); }
+.lead-bar__input:focus { border-bottom-color: var(--green); }
 .lead-bar__select {
-  background: rgba(255,255,255,.25);
-  border: 1px solid rgba(1,70,78,.3);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(1,70,78,.4);
   color: var(--green);
   font-family: var(--ff-sans);
   font-size: 14px;
   font-weight: 300;
-  padding: 12px 16px;
+  padding: 10px 0;
   outline: none;
   cursor: pointer;
-  min-width: 155px;
+  width: 100%;
   -webkit-appearance: none;
+  transition: border-color .2s;
 }
+.lead-bar__select:focus { border-bottom-color: var(--green); }
 .lead-bar__select option { color: #1a1a1a; background: #fff; }
 .lead-bar__btn {
   font-family: var(--ff-sans);
@@ -365,11 +377,13 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
   text-transform: uppercase;
   color: var(--cream);
   background: var(--green);
-  padding: 13px 28px;
+  padding: 17px 32px;
   border: none;
   cursor: pointer;
   white-space: nowrap;
   transition: background .2s;
+  margin-left: 24px;
+  align-self: flex-end;
 }
 .lead-bar__btn:hover { background: #013840; }
 .lead-bar__consent {
@@ -377,9 +391,9 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
   align-items: flex-start;
   gap: 10px;
   font-size: 11px;
-  color: rgba(1,70,78,.6);
-  margin-top: 14px;
-  line-height: 1.5;
+  color: rgba(1,70,78,.55);
+  margin-top: 20px;
+  line-height: 1.55;
 }
 .lead-bar__consent input[type="checkbox"] { margin-top: 2px; accent-color: var(--green); flex-shrink: 0; }
 
@@ -856,10 +870,10 @@ details.faq__item[open] summary::after { content: '−'; }
   .nav { padding: 0 20px; height: 60px; }
   .section, .notforyou, .final-banner { padding: 64px 20px; }
   .container { padding: 0 20px; }
-  .lead-bar { padding: 24px 20px; }
-  .lead-bar__wrap { grid-template-columns: 1fr; gap: 20px; }
-  .lead-bar__form { flex-direction: column; }
-  .lead-bar__input, .lead-bar__select { width: 100%; }
+  .lead-bar { padding: 44px 20px; }
+  .lead-bar__wrap { grid-template-columns: 1fr; gap: 28px; }
+  .lead-bar__form { grid-template-columns: 1fr; gap: 20px; }
+  .lead-bar__btn { margin-left: 0; padding: 17px; }
   .matters__grid { grid-template-columns: 1fr; gap: 48px; }
   .paths__grid { grid-template-columns: 1fr; }
   .paths__card { border-right: none; border-bottom: 1px solid var(--line); }
@@ -913,39 +927,35 @@ details.faq__item[open] summary::after { content: '−'; }
 <!-- LEAD BAR -->
 <div class="lead-bar" id="lead-bar">
   <div class="lead-bar__wrap">
-    <div class="lead-bar__label">
-      <span class="lead-bar__title">Get the free guide</span>
-      <div class="lead-bar__hints">
-        <span class="lead-bar__hint">
-          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          Name
-        </span>
-        <span class="lead-bar__hint">
-          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          Email
-        </span>
-        <span class="lead-bar__hint">
-          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          Your path
-        </span>
-      </div>
+    <div class="lead-bar__left">
+      <p class="lead-bar__title">Get the <em>free guide</em></p>
+      <p class="lead-bar__sub">Free PDF, sent to your inbox.<br>No calls unless you ask.</p>
     </div>
     <div class="lead-bar__right">
       <form class="lead-bar__form" id="bar-form" onsubmit="return handleBar(event)">
-        <input class="lead-bar__input" type="text"  id="bar-name"  placeholder="First name"    required>
-        <input class="lead-bar__input" type="email" id="bar-email" placeholder="Email address" required>
-        <select class="lead-bar__select" id="bar-path">
-          <option value="" disabled selected>Your path</option>
-          <option value="Second home">Second home</option>
-          <option value="Relocation">Relocation</option>
-          <option value="Investment">Investment</option>
-          <option value="Not sure yet">Not sure yet</option>
-        </select>
-        <button type="submit" class="lead-bar__btn">Read the guide</button>
+        <div class="lead-bar__field">
+          <span class="lead-bar__field-label">First name</span>
+          <input class="lead-bar__input" type="text" id="bar-name" placeholder="Your first name" required>
+        </div>
+        <div class="lead-bar__field">
+          <span class="lead-bar__field-label">Email address</span>
+          <input class="lead-bar__input" type="email" id="bar-email" placeholder="you@example.com" required>
+        </div>
+        <div class="lead-bar__field">
+          <span class="lead-bar__field-label">Your path <span style="color:var(--green);opacity:.5">*</span></span>
+          <select class="lead-bar__select" id="bar-path">
+            <option value="" disabled selected>Choose your path</option>
+            <option value="Second home">Second home</option>
+            <option value="Relocation">Relocation</option>
+            <option value="Investment">Investment</option>
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+        </div>
+        <button type="submit" class="lead-bar__btn">Send me the guide →</button>
       </form>
       <label class="lead-bar__consent">
         <input type="checkbox" id="bar-mkt">
-        I agree to receive occasional market updates from NIRON Invest Group. Unsubscribe any time.
+        Also send me occasional emails about buying in Cyprus. Unsubscribe any time. <a href="#" style="color:rgba(1,70,78,.55);text-underline-offset:3px">Privacy policy</a>
       </label>
     </div>
   </div>
