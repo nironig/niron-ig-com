@@ -903,28 +903,40 @@ details.faq__item[open] summary::after { content: '−'; }
   border-bottom: 1px solid rgba(255,255,255,.1);
   margin-bottom: 20px;
 }
-.footer__logo img { height: 32px; width: auto; display: block; filter: brightness(0) invert(1); opacity: .8; }
+.footer__logo img { height: 36px; width: auto; display: block; }
 .footer__tagline {
   font-family: var(--ff-serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 300;
-  font-size: 18px;
+  font-size: 20px;
+  color: #fff;
+  letter-spacing: 0;
+}
+.footer__tagline em {
+  font-style: italic;
   color: var(--amber);
-  opacity: .7;
 }
 .footer__links { display: flex; gap: 24px; list-style: none; }
 .footer__links a {
   font-family: var(--ff-sans);
   font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 2.5px;
+  font-weight: 400;
+  letter-spacing: 2px;
   text-transform: uppercase;
-  color: rgba(255,255,255,.35);
+  color: rgba(255,255,255,.4);
   text-decoration: none;
+  text-underline-offset: 3px;
   transition: color .2s;
 }
-.footer__links a:hover { color: rgba(255,255,255,.75); }
-.footer__legal { font-size: 11.5px; color: var(--light-dark); line-height: 1.6; opacity: .6; }
+.footer__links a:hover { color: rgba(255,255,255,.75); text-decoration: underline; }
+.footer__legal {
+  font-family: var(--ff-sans);
+  font-weight: 300;
+  font-size: 11.5px;
+  color: rgba(255,255,255,.4);
+  line-height: 1.72;
+  margin-top: 20px;
+}
 
 /* ── RESPONSIVE ───────────────────── */
 @media (max-width: 1024px) {
@@ -1329,13 +1341,13 @@ details.faq__item[open] summary::after { content: '−'; }
     <a href="https://uk.niron-ig.com" class="footer__logo">
       <img src="https://uk.niron-ig.com/niron-logo-guide.png" alt="NIRON Invest Group">
     </a>
-    <span class="footer__tagline">Where capital lives &amp; breathes</span>
+    <span class="footer__tagline">Where capital <em>has a foundation.</em></span>
     <ul class="footer__links">
       <li><a href="#">Privacy policy</a></li>
-      <li><a href="https://uk.niron-ig.com">Main site</a></li>
+      <li><a href="#" onclick="Cookiebot && Cookiebot.renew(); return false;">Cookie settings</a></li>
     </ul>
   </div>
-  <p class="footer__legal">NIRON Invest Group · This guide is for information only and does not constitute financial, legal or tax advice. Consult a qualified adviser before making any investment decision.</p>
+  <p class="footer__legal">This guide is for general information and education only. Niron Invest Group does not provide tax, legal or financial advice. Tax and immigration outcomes depend on individual circumstances and must be confirmed with licensed advisers in the UK and Cyprus. Property values can fall as well as rise.<br><br>Niron Invest Group · Paphos, Cyprus · <a href="#" style="color:rgba(255,255,255,.4);text-underline-offset:3px">Privacy policy</a> · <a href="#" onclick="Cookiebot && Cookiebot.renew(); return false;" style="color:rgba(255,255,255,.4);text-underline-offset:3px">Cookie settings</a></p>
 </footer>
 
 <script>
