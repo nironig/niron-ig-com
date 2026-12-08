@@ -644,15 +644,15 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
 }
 
 /* ── CONSULTATION ─────────────────── */
-.consult { background: #fff; }
+.consult { background: var(--cream); }
 .consult__grid { display: grid; grid-template-columns: 1fr 460px; gap: 80px; align-items: start; }
 .consult__h2 { margin-bottom: 20px; }
 .consult__lead { font-size: 15.5px; color: var(--text-mid); line-height: 1.75; margin-bottom: 32px; }
 .consult__list { list-style: none; margin-bottom: 40px; }
 .consult__list li {
   display: flex;
-  gap: 16px;
-  font-size: 15px;
+  gap: 18px;
+  font-size: 14.5px;
   color: var(--text-mid);
   padding: 13px 0;
   border-bottom: 1px solid var(--line);
@@ -668,42 +668,78 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
   margin-top: 10px;
   flex-shrink: 0;
 }
-.consult__advisor { display: flex; align-items: center; gap: 16px; margin-top: 36px; }
-.consult__advisor-img { width: 56px; height: 56px; object-fit: cover; object-position: center top; display: block; }
-.consult__advisor-name { font-family: var(--ff-serif); font-weight: 400; font-size: 18px; color: var(--text); display: block; }
+.consult__advisor { display: flex; align-items: center; gap: 18px; margin-top: 32px; }
+.consult__advisor-img {
+  width: 64px; height: 64px;
+  object-fit: cover; object-position: center top;
+  display: block;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  flex-shrink: 0;
+}
+.consult__advisor-name { font-family: var(--ff-serif); font-weight: 400; font-size: 20px; color: var(--text); display: block; }
 .consult__advisor-role {
   font-family: var(--ff-sans);
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 500;
   letter-spacing: 2.5px;
   text-transform: uppercase;
-  color: var(--grey);
+  color: var(--amber);
   display: block;
-  margin-top: 3px;
+  margin-top: 4px;
 }
 
-/* form */
+/* form card */
 .consult__form {
-  background: var(--cream);
-  padding: 48px 44px;
-  border-top: 2px solid var(--amber);
-  border-left: 1px solid var(--line);
-  border-right: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  background: #fff;
+  padding: 44px 40px;
+  border: 1px solid var(--line);
   position: relative;
+  overflow: hidden;
+}
+.consult__form::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--amber);
+}
+.consult__form-olive {
+  position: absolute;
+  top: -10px; right: -20px;
+  width: 180px;
+  opacity: .18;
+  pointer-events: none;
+  transform: rotate(10deg);
 }
 .consult__form-title {
-  font-family: var(--ff-serif);
+  font-family: var(--ff-georgia);
   font-weight: 400;
-  font-size: 22px;
+  font-size: 20px;
   color: var(--green);
-  margin-bottom: 32px;
+  margin-bottom: 6px;
+  position: relative;
+  z-index: 1;
 }
-.cf { margin-bottom: 24px; }
+.consult__form-title em {
+  font-family: var(--ff-serif);
+  font-style: italic;
+  font-weight: 300;
+  color: var(--amber);
+}
+.consult__form-sub {
+  font-size: 12px;
+  color: var(--grey);
+  line-height: 1.55;
+  margin-bottom: 28px;
+  position: relative;
+  z-index: 1;
+}
+.cf { margin-bottom: 22px; position: relative; z-index: 1; }
 .cf label {
   display: block;
   font-family: var(--ff-sans);
-  font-size: 10.5px;
+  font-size: 10px;
   font-weight: 500;
   letter-spacing: 2.5px;
   text-transform: uppercase;
@@ -718,7 +754,7 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
   border-bottom: 1px solid var(--line);
   padding: 10px 0;
   font-family: var(--ff-sans);
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 300;
   color: var(--text);
   outline: none;
@@ -726,22 +762,18 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
   -webkit-appearance: none;
 }
 .cf input:focus, .cf select:focus { border-bottom-color: var(--green); }
-.cf textarea {
-  display: block;
-  width: 100%;
-  border: 1px solid var(--line);
-  background: transparent;
-  padding: 10px;
-  font-family: var(--ff-sans);
-  font-size: 15px;
-  font-weight: 300;
-  color: var(--text);
-  outline: none;
-  resize: none;
-  height: 72px;
-  transition: border-color .2s;
+.cf-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 11px;
+  color: var(--grey);
+  line-height: 1.55;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
 }
-.cf textarea:focus { border-color: var(--green); }
+.cf-consent input[type="checkbox"] { margin-top: 2px; accent-color: var(--green); flex-shrink: 0; }
 .cf-submit {
   width: 100%;
   font-family: var(--ff-sans);
@@ -754,17 +786,11 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
   border: none;
   padding: 17px;
   cursor: pointer;
-  margin-top: 10px;
   transition: background .2s;
+  position: relative;
+  z-index: 1;
 }
 .cf-submit:hover { background: #013840; }
-.cf-privacy {
-  font-size: 11px;
-  color: var(--grey);
-  margin-top: 12px;
-  line-height: 1.55;
-  text-align: center;
-}
 
 /* ── FINAL BANNER ─────────────────── */
 .final-banner { position: relative; padding: 112px 44px; text-align: center; overflow: hidden; }
@@ -1142,59 +1168,71 @@ details.faq__item[open] summary::after { content: '−'; }
   <div class="container">
     <div class="consult__grid">
       <div>
-        <span class="eyebrow">More than a guide</span>
+        <span class="eyebrow">Book your consultation</span>
         <h2 class="h2 consult__h2">
           <span class="h-georgia">Request your confidential</span>
           <span class="h-accent">30-minute Cyprus consultation.</span>
         </h2>
-        <p class="consult__lead">The guide answers the general questions. The call answers yours. You'll speak with an adviser who has bought property in Cyprus themselves — not a salesperson reading from a script.</p>
+        <p class="consult__lead">Complete the form and one of our advisors will contact you to arrange a time that suits your schedule. We gladly accommodate UK afternoon and weekend availability.</p>
         <ul class="consult__list">
-          <li>Ownership structure and tax residency, matched to your situation</li>
-          <li>Developer vetting and project selection for your path</li>
-          <li>Budget planning including all acquisition costs, not just the price</li>
-          <li>Timeline from first visit to keys, for your specific circumstances</li>
-          <li>Whether Cyprus actually makes sense for your goals right now</li>
+          <li>Complimentary and completely non-transactional</li>
+          <li>Conducted directly by Michael Datchebli — UK Advisory Consultant based in Paphos, Cyprus</li>
+          <li>Tailored to your specific legal, tax, and capital position</li>
+          <li>No property listings or sales pitches during the initial call</li>
+          <li>UK-friendly scheduling — evenings and weekends available</li>
         </ul>
         <div class="consult__advisor">
-          <img src="https://uk.niron-ig.com/michael-lp.jpg" alt="Michał Danielski" class="consult__advisor-img">
+          <img src="https://uk.niron-ig.com/michael-lp.jpg" alt="Michael Datchebli" class="consult__advisor-img">
           <div>
-            <span class="consult__advisor-name">Michał Danielski</span>
-            <span class="consult__advisor-role">Advisory Director, Cyprus · Paphos</span>
+            <span class="consult__advisor-name">Michael Datchebli</span>
+            <span class="consult__advisor-role">UK Advisory Consultant · Paphos</span>
           </div>
         </div>
       </div>
       <div>
         <form class="consult__form" id="consult-form" onsubmit="return handleConsult(event)">
-          <p class="consult__form-title">Schedule my advisory call</p>
-          <div class="cf"><label>First name</label><input type="text" id="cf-name" required></div>
-          <div class="cf"><label>Email address</label><input type="email" id="cf-email" required></div>
+          <img src="https://uk.niron-ig.com/olive-deco.png" class="consult__form-olive" alt="" aria-hidden="true">
+          <p class="consult__form-title">Schedule my <em>30-minute call</em></p>
+          <p class="consult__form-sub">Strictly confidential &nbsp;·&nbsp; No automated robocalls &nbsp;·&nbsp; Direct consultation with an experienced partner in Cyprus</p>
           <div class="cf">
-            <label>Which best describes you?</label>
+            <label>Full name</label>
+            <input type="text" id="cf-name" placeholder="Your full name" required>
+          </div>
+          <div class="cf">
+            <label>Direct phone number (UK +44)</label>
+            <input type="tel" id="cf-phone" placeholder="+44 7xxx xxxxxx">
+          </div>
+          <div class="cf">
+            <label>Email address</label>
+            <input type="email" id="cf-email" placeholder="you@example.com" required>
+          </div>
+          <div class="cf">
+            <label>Primary objective</label>
             <select id="cf-path">
-              <option value="" disabled selected>Select your path</option>
+              <option value="" disabled selected>Select your objective</option>
               <option value="Second home">Second home</option>
-              <option value="Relocation">Relocation</option>
-              <option value="Investment">Investment</option>
+              <option value="Relocation">Relocation &amp; residency</option>
+              <option value="Investment">Investment only</option>
+              <option value="Retirement">Retirement</option>
               <option value="Not sure yet">Not sure yet</option>
             </select>
           </div>
           <div class="cf">
-            <label>Planning ahead within</label>
-            <select id="cf-timeline">
-              <option value="" disabled selected>Select timeline</option>
-              <option value="3 months">3 months</option>
-              <option value="6 months">6 months</option>
-              <option value="12 months">12 months</option>
-              <option value="2+ years">2+ years</option>
-              <option value="Just exploring">Just exploring</option>
+            <label>Allocated capital budget</label>
+            <select id="cf-budget">
+              <option value="" disabled selected>Select your budget range</option>
+              <option value="Under 200k">Under €200,000</option>
+              <option value="200-350k">€200,000 – €350,000</option>
+              <option value="350-600k">€350,000 – €600,000</option>
+              <option value="600k+">€600,000+</option>
+              <option value="Not decided">Not decided yet</option>
             </select>
           </div>
-          <div class="cf">
-            <label>Anything to know beforehand (optional)</label>
-            <textarea id="cf-message" placeholder="e.g. budget range, specific questions…"></textarea>
-          </div>
-          <button type="submit" class="cf-submit">Schedule my advisory call</button>
-          <p class="cf-privacy">Your details are used only to arrange your call and will not be shared with any third party.</p>
+          <label class="cf-consent">
+            <input type="checkbox" id="cf-consent" required>
+            I consent to NIRON Invest Group contacting me by phone to arrange the consultation. My data will be processed in accordance with the <a href="#" style="color:var(--green);text-underline-offset:2px">Privacy Policy</a> and will not be shared with third parties.
+          </label>
+          <button type="submit" class="cf-submit">Schedule my 30-minute call →</button>
         </form>
       </div>
     </div>
@@ -1292,11 +1330,11 @@ function handleConsult(e) {
   e.preventDefault();
   var n=document.getElementById('cf-name').value.trim();
   var em=document.getElementById('cf-email').value.trim();
+  var ph=document.getElementById('cf-phone').value.trim();
   var p=document.getElementById('cf-path').value;
-  var t=document.getElementById('cf-timeline').value;
-  var msg=document.getElementById('cf-message').value.trim();
+  var b=document.getElementById('cf-budget').value;
   if(!n||!em) return false;
-  pushLead({name:n,email:em,goal:p||'Not specified',marketing_consent:true,source:'uk.niron-ig.com · Cyprus Guide · Consultation',consent:true,message:(t?'Timeline: '+t+'. ':'')+msg});
+  pushLead({name:n,email:em,phone:ph,goal:p||'Not specified',marketing_consent:true,source:'uk.niron-ig.com · Cyprus Guide · Consultation',consent:true,message:'Budget: '+(b||'Not specified')});
   thanks(document.getElementById('consult-form'),"We'll be in touch within one business day to arrange your call.");
   return false;
 }
