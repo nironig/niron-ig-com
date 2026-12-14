@@ -432,6 +432,12 @@ p { font-size: 15.5px; line-height: 1.75; letter-spacing: 0.15px; color: var(--t
   margin-bottom: 2px;
 }
 .lead-bar__btn:hover { background: #e09530; }
+.lead-bar__consent {
+  display: flex; align-items: flex-start; justify-content: center; gap: 10px;
+  font-family: var(--ff-sans); font-size: 12px; font-weight: 300;
+  color: rgba(255,255,255,.7); line-height: 1.5; margin-bottom: 12px; text-align: left;
+}
+.lead-bar__consent input { margin-top: 3px; accent-color: var(--amber); flex-shrink: 0; }
 .lead-bar__disclaimer {
   font-family: var(--ff-sans);
   font-size: 11px;
@@ -1061,10 +1067,11 @@ details.faq__item[open] summary::after { content: '−'; }
   <div class="hero__body">
     <span class="hero__eyebrow">Read it now</span>
     <h1 class="hero__h1">
-      <span class="hero__h1-line1">Read it before you speak to anyone selling you Cyprus.</span>
-      <span class="hero__h1-line2">Including us.</span>
+      <span class="hero__h1-line1">Cyprus,</span>
+      <span class="hero__h1-line2">in the right order.</span>
     </h1>
     <div class="hero__rule"></div>
+    <p style="font-family:var(--ff-sans);font-weight:300;font-size:17px;line-height:1.7;color:rgba(255,255,255,.85);max-width:600px;margin:0 auto 32px;">A free 30-page guide for UK buyers: how buying in Cyprus works, what it really costs, and what to check before you commit.</p>
     <div class="hero__btns">
       <a href="#lead-bar" class="btn btn-primary">Send me the guide</a>
     </div>
@@ -1108,6 +1115,10 @@ details.faq__item[open] summary::after { content: '−'; }
       </div>
       <button type="submit" class="lead-bar__btn">Send me the guide →</button>
     </form>
+    <label class="lead-bar__consent">
+      <input type="checkbox" id="bar-mkt">
+      <span>Also send me occasional emails about buying in Cyprus. Unsubscribe any time.</span>
+    </label>
     <p class="lead-bar__disclaimer">Free PDF, sent to your inbox. No calls unless you ask. <a href="#">Privacy policy</a></p>
   </div>
 </section>
@@ -1140,7 +1151,7 @@ details.faq__item[open] summary::after { content: '−'; }
           </div>
           <div>
             <p class="matters__item-title">Contract</p>
-            <p class="matters__item-text">The contract stage is where most buyers are exposed. You cannot rely on the developer's solicitor — you need independent legal counsel who works exclusively for you.</p>
+            <p class="matters__item-text">The contract stage is where most buyers are exposed. You cannot rely on the developer's lawyer — you need independent legal counsel who works exclusively for you.</p>
           </div>
         </div>
         <div class="matters__item">
@@ -1274,12 +1285,12 @@ details.faq__item[open] summary::after { content: '−'; }
       </div>
     </div>
     <div class="authors__quote">
-      <blockquote>If I couldn't put my own money in it, I won't put yours in it. That rule has cost us projects. It has never cost us a client.</blockquote>
+      <blockquote>If I wouldn't put my own money in it, I won't put yours in it. That rule has cost us projects. It has never cost us a client.</blockquote>
       <cite>— Sebastian Bruski</cite>
     </div>
     <ul class="authors__bullets">
       <li>No developer pays us a referral fee. Our fee comes from the buyer — that is the only way to give advice without a conflict.</li>
-      <li>Independent legal checks with the buyer's own solicitor on every transaction, as a non-negotiable condition of working together.</li>
+      <li>Independent legal checks with the buyer's own lawyer on every transaction, as a non-negotiable condition of working together.</li>
       <li>Every project we recommend, we have visited, vetted and, in most cases, invested in ourselves or for family members.</li>
     </ul>
   </div>
@@ -1295,11 +1306,11 @@ details.faq__item[open] summary::after { content: '−'; }
           <span class="h-georgia">Request your confidential</span>
           <span class="h-accent">30-minute Cyprus consultation.</span>
         </h2>
-        <p class="consult__lead">Complete the form and one of our advisors will contact you to arrange a time that suits your schedule. We gladly accommodate UK afternoon and weekend availability.</p>
+        <p class="consult__lead">Complete the form and one of our advisers will contact you to arrange a time that suits your schedule. We gladly accommodate UK afternoon and weekend availability.</p>
         <ul class="consult__list">
           <li>Complimentary and completely non-transactional</li>
           <li>Conducted directly by Michael Datchebli — UK Advisory Consultant based in Paphos, Cyprus</li>
-          <li>Tailored to your specific legal, tax, and capital position</li>
+          <li>Tailored to your goals, timeline and budget</li>
           <li>No property listings or sales pitches during the initial call</li>
           <li>UK-friendly scheduling — evenings and weekends available</li>
         </ul>
@@ -1315,7 +1326,7 @@ details.faq__item[open] summary::after { content: '−'; }
         <form class="consult__form" id="consult-form" onsubmit="return handleConsult(event)">
           <img src="https://uk.niron-ig.com/olive-deco.png" class="consult__form-olive" alt="" aria-hidden="true">
           <p class="consult__form-title">Schedule my <em>30-minute call</em></p>
-          <p class="consult__form-sub">Strictly confidential &nbsp;·&nbsp; No automated robocalls &nbsp;·&nbsp; Direct consultation with an experienced partner in Cyprus</p>
+          <p class="consult__form-sub">Strictly confidential &nbsp;·&nbsp; Direct consultation with an experienced partner in Cyprus</p>
           <div class="cf">
             <label>Full name</label>
             <input type="text" id="cf-name" placeholder="Your full name" required>
@@ -1394,7 +1405,11 @@ details.faq__item[open] summary::after { content: '−'; }
       </details>
       <details class="faq__item">
         <summary>Is this up-to-date?</summary>
-        <div class="faq__answer">The guide reflects the rules in force from 2026, including the changes to stamp duty and the April 2025 UK inheritance tax reform. We update it when the rules change.</div>
+        <div class="faq__answer">The guide reflects the rules in force from 2026, including the changes to stamp duty and the April 2025 UK inheritance tax reform. This edition was published in November 2026, and we update it when the rules change.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Is this tax or legal advice?</summary>
+        <div class="faq__answer">No. The guide is general information and education only. Niron Invest Group does not provide tax, legal or financial advice. Tax and immigration outcomes depend on individual circumstances and must be confirmed with licensed advisers in the UK and Cyprus.</div>
       </details>
       <details class="faq__item">
         <summary>Do you work in Northern Cyprus?</summary>
@@ -1415,7 +1430,7 @@ details.faq__item[open] summary::after { content: '−'; }
       <a href="https://uk.niron-ig.com" class="footer__logo">
         <img src="https://uk.niron-ig.com/niron-logo-amber.svg" alt="NIRON Invest Group">
       </a>
-      <span class="footer__tagline">Where capital <em>has a foundation.</em></span>
+      <span class="footer__tagline">Where capital <em>finds its foundation.</em></span>
       <ul class="footer__links">
         <li><a href="#">Privacy policy</a></li>
         <li><a href="#" onclick="if(typeof Cookiebot!=='undefined')Cookiebot.renew();return false;">Cookie settings</a></li>
@@ -1428,27 +1443,18 @@ details.faq__item[open] summary::after { content: '−'; }
 
 <script>
 function eid() { return 'ev_' + Date.now() + '_' + Math.random().toString(36).substr(2,8); }
-function pushLead(payload) {
+function pushLead(payload, evName) {
   var id = eid();
-  payload.capi = { event_name:'Lead', event_id:id, content_name:'UK Guide Download', event_source_url:window.location.href };
+  evName = evName || 'UK Guide Download';
+  payload.capi = { event_name:'Lead', event_id:id, content_name:evName, event_source_url:window.location.href };
   fetch('https://crm.niron-ig.com/api/leads/uk-guide', {
     method:'POST', headers:{'Content-Type':'application/json'},
     body:JSON.stringify(payload), mode:'no-cors'
   }).catch(function(){});
-  if(typeof fbq==='function') fbq('track','Lead',{content_name:'UK Guide Download',content_category:payload.goal},{eventID:id});
+  if(typeof fbq==='function') fbq('track','Lead',{content_name:evName,content_category:payload.goal},{eventID:id});
 }
 function thanks(form, msg) {
   form.innerHTML = '<div style="text-align:center;padding:40px 0"><p style="font-family:\'Cormorant Garamond\',serif;font-size:1.6rem;color:#01464E;margin-bottom:12px">Thank you.</p><p style="font-size:14px;color:#3E5357;line-height:1.65">'+msg+'</p></div>';
-}
-function handleHero(e) {
-  e.preventDefault();
-  var n=document.getElementById('hero-name').value.trim();
-  var em=document.getElementById('hero-email').value.trim();
-  var p=document.getElementById('hero-goal').value;
-  if(!em) return false;
-  pushLead({name:n,email:em,goal:p||'Not specified',marketing_consent:true,source:'uk.niron-ig.com · Cyprus Guide · Hero',consent:true,message:''});
-  thanks(document.getElementById('hero-form'),'Your guide is on its way to '+em+'. Check your inbox.');
-  return false;
 }
 function handleBar(e) {
   e.preventDefault();
@@ -1469,7 +1475,7 @@ function handleConsult(e) {
   var p=document.getElementById('cf-path').value;
   var b=document.getElementById('cf-budget').value;
   if(!n||!em) return false;
-  pushLead({name:n,email:em,phone:ph,goal:p||'Not specified',marketing_consent:true,source:'uk.niron-ig.com · Cyprus Guide · Consultation',consent:true,message:'Budget: '+(b||'Not specified')});
+  pushLead({name:n,email:em,phone:ph,goal:p||'Not specified',marketing_consent:false,source:'uk.niron-ig.com · Cyprus Guide · Consultation',consent:true,message:'Budget: '+(b||'Not specified')}, 'UK Consultation Request');
   thanks(document.getElementById('consult-form'),"We'll be in touch within one business day to arrange your call.");
   return false;
 }
